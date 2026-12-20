@@ -3,14 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#F4EBDD">
 <title>Oráculo da Nayô</title>
 <meta name="claude:search" content="Site de uma taróloga com consultas de tarô, trabalhos energéticos, mentoria e clube de assinatura. A pessoa tira uma carta do dia virando cartas ilustradas, escolhe o tipo de atendimento, vê preços em real, euro ou libra e passa por depoimentos empilhados como um baralho. Visual bege, verde sálvia e rosa antigo, com lua e ramos de lunária em traço dourado.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Ibarra+Real+Nova:ital,wght@0,400..700;1,400..700&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#F4EBDD,#1E251C);--paper:light-dark(#FBF7EF,#283125);--ink:light-dark(#4A4039,#F1E8DA);--soft:light-dark(#6B5E54,#CFC4B4);--line:light-dark(#E2D3B8,#3F4A3A);--sal:#65775B;--noite:#3C4936;--rosa:#DDAEB5;--veu:light-dark(#F0D9DA,#3A2E30);--ouro:#C5A46D;--ouroT:light-dark(#80622F,#D9BE8E);--serif:'Ibarra Real Nova',Georgia,serif;--sans:'Hanken Grotesk',Helvetica,Arial,sans-serif}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:#F4EBDD;--paper:#FBF7EF;--ink:#4A4039;--soft:#6B5E54;--line:#E2D3B8;--sal:#65775B;--noite:#3C4936;--rosa:#DDAEB5;--veu:#F0D9DA;--ouro:#C5A46D;--ouroT:#80622F;--serif:'Ibarra Real Nova',Georgia,serif;--sans:'Hanken Grotesk',Helvetica,Arial,sans-serif}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--sans);overflow-x:clip}
@@ -33,7 +34,7 @@ a{color:inherit}
 <body>
 
 <style>
-header{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .3s}
+header{position:sticky;top:0;z-index:30;background:rgba(244,235,221,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid transparent;transition:border-color .3s}
 header.sc{border-color:var(--line)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:72px}
 .logo{font:400 26px/1 var(--serif);text-decoration:none;white-space:nowrap}
@@ -109,7 +110,7 @@ nav.top .btn{min-height:42px;padding:0 20px;color:#FBF7EF}
 @keyframes bob{50%{translate:0 -6px}}
 .tw{position:absolute;color:var(--ouro);animation:tw 4s ease-in-out infinite}
 @keyframes tw{0%,100%{opacity:.25;transform:scale(.7)}50%{opacity:1;transform:scale(1)}}
-@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr);min-height:0;padding-top:24px}.stage{max-width:460px}.hero .q{margin-top:20px}}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr);min-height:0;padding-top:24px;gap:22px}.hero .wrap>div:first-child{display:contents}.hero h1{order:1}.hero .q{order:2;margin-top:0}.stage{order:3;max-width:420px;width:100%}.read{order:4;margin-top:0}.hero .cta{order:5;margin-top:4px}.read.on~.cta,.hero .wrap:has(.read.on) .cta{display:none}}
 </style>
 <section class="hero" aria-label="Início">
 <div class="wrap">
@@ -143,7 +144,8 @@ nav.top .btn{min-height:42px;padding:0 20px;color:#FBF7EF}
 </section>
 
 <style>
-.sec{padding:clamp(72px,10vw,128px) 0}
+.sec{padding:clamp(72px,10vw,128px) 0;overflow:hidden}
+#raizes{overflow:visible}
 .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px 40px;margin-bottom:clamp(32px,5vw,56px)}
 .head h2{font-size:clamp(38px,4.6vw,60px)}
 .head p{max-width:440px;color:var(--soft)}
@@ -388,7 +390,7 @@ nav.top .btn{min-height:42px;padding:0 20px;color:#FBF7EF}
 .stack{position:relative;height:clamp(380px,36vw,440px);touch-action:pan-y}
 .dc{position:absolute;inset:0;padding:clamp(28px,3.5vw,44px);border-radius:14px;background:var(--paper);border:1.5px solid var(--ouro);display:flex;flex-direction:column;justify-content:space-between;gap:20px;transition:transform .6s cubic-bezier(.2,.8,.2,1),opacity .6s;box-shadow:0 26px 40px -30px rgba(60,50,40,.6);user-select:none}
 .dc:nth-child(3n+2){background:var(--veu)}
-.dc:nth-child(3n){background:light-dark(#E9EDE3,#2F3A2C)}
+.dc:nth-child(3n){background:#E9EDE3}
 .dc p{font:400 clamp(22px,2.2vw,28px)/1.32 var(--serif)}
 .dc .ft{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:15px;color:var(--soft)}
 .dc .ft button{font:500 15px var(--sans);color:var(--ink);background:none;border:0;text-decoration:underline;text-decoration-color:var(--ouro);text-underline-offset:5px;cursor:pointer;min-height:44px;padding:0}
@@ -397,7 +399,7 @@ dialog{border:0;border-radius:12px;padding:0;max-width:min(560px,92vw);backgroun
 dialog::backdrop{background:rgba(30,37,28,.65);backdrop-filter:blur(3px)}
 dialog img{width:100%;height:auto}
 dialog .x{position:absolute;right:10px;top:10px;width:44px;height:44px;border-radius:50%;border:0;background:#3C4936;color:#F4EBDD;font-size:22px;cursor:pointer}
-@media(max-width:860px){.dp{grid-template-columns:minmax(0,1fr)}.stack{height:420px}}
+@media(max-width:860px){.dp{grid-template-columns:minmax(0,1fr)}.stack{height:390px;margin-right:28px}}
 </style>
 <section class="sec" id="depo">
 <div class="wrap dp">
@@ -412,7 +414,7 @@ dialog .x{position:absolute;right:10px;top:10px;width:44px;height:44px;border-ra
 </section>
 
 <style>
-#sobre{background:var(--paper)}
+#sobre{background:var(--paper);overflow:hidden}
 .sb{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(32px,6vw,90px);align-items:center}
 .ph-me{position:relative}
 .ph-me img.me{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;border-radius:220px 220px 10px 10px}
@@ -445,13 +447,14 @@ dialog .x{position:absolute;right:10px;top:10px;width:44px;height:44px;border-ra
 
 <style>
 #contato{background:var(--noite);color:#F4EBDD;position:relative;overflow:hidden;text-align:center}
-#contato .lua{position:absolute;left:50%;top:50%;width:min(720px,120vw);translate:-50% -50%;opacity:.42;pointer-events:none}
-#contato .ring{position:absolute;left:50%;top:50%;width:min(900px,150vw);translate:-50% -50%;opacity:.5;animation:spin 160s linear infinite reverse;pointer-events:none}
+#contato .lua{position:absolute;right:-8%;top:-18%;width:min(520px,70vw);opacity:.95;pointer-events:none}
+#contato .ring{position:absolute;right:calc(-8% - min(70px,9vw));top:calc(-18% - min(70px,9vw));width:min(660px,88vw);opacity:.6;animation:spin 160s linear infinite reverse;pointer-events:none}
 #contato .wrap{position:relative;display:flex;flex-direction:column;align-items:center;gap:22px}
 #contato h2{font-size:clamp(48px,7vw,96px)}
 #contato p{max-width:460px;color:#DCD3C3}
 #contato .row{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:10px}
 #contato .lab{color:#DCD3C3}
+@media(max-width:700px){#contato .lua{width:58vw;right:-14vw;top:-6vw}#contato .ring{width:76vw;right:-23vw;top:-15vw}#contato .wrap{padding-top:40vw}}
 footer{background:var(--noite);color:#DCD3C3;font-size:14px;border-top:1px solid rgba(197,164,109,.35)}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding-top:26px;padding-bottom:26px}
 footer a{color:#F4EBDD}
