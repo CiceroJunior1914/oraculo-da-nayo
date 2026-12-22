@@ -34,7 +34,7 @@
   <link rel="icon" href="assets/img/favicon-48.png" sizes="48x48" type="image/png">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
   <link rel="manifest" href="site.webmanifest">
-  <meta name="theme-color" content="#3a1f3d">
+  <meta name="theme-color" content="#5B3A73">
   <meta name="color-scheme" content="light">
 
   <!-- Desempenho -->
@@ -100,419 +100,370 @@
             { "@type": "Offer", "price": "140", "priceCurrency": "BRL", "itemOffered": { "@type": "Service", "name": "Consulta de tarô de 1 hora por vídeo" } },
             { "@type": "Offer", "price": "110", "priceCurrency": "BRL", "itemOffered": { "@type": "Service", "name": "Alinhamento energético com ThetaHealing" } },
             { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Magia autoral (valor sob consulta)" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mentoria Raízes: 4 encontros com tarô e ThetaHealing" } }
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mentoria Raízes: 4 encontros com tarô e ThetaHealing" } },
+            { "@type": "Offer", "url": "https://pay.hotmart.com/U108941999A", "itemOffered": { "@type": "Product", "name": "Guia Prático: Valide Sua Jornada e Conquiste a Vida dos Sonhos", "brand": "Oráculo da Nayô" } }
           ]
         }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://oraculo-da-nayo.vercel.app/#perguntas",
-        "mainEntity": [
-          { "@type": "Question", "name": "Como funciona a consulta de tarô online?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Tudo acontece pelo WhatsApp. Você envia nome completo e data de nascimento, e os dados da outra pessoa, se for o caso. Na consulta de 1 hora por vídeo você acompanha a tiragem ao vivo e pode perguntar; nas perguntas de sim ou não e na consulta de 30 minutos você recebe a leitura em foto e áudio." } },
-          { "@type": "Question", "name": "Como faço o agendamento e o pagamento?",
-            "acceptedAnswer": { "@type": "Answer", "text": "O agendamento é feito mediante o pagamento, que garante o seu horário na ordem de agendamento. O pagamento é por Pix no Brasil ou por Wise e PayPal em euro e libra." } },
-          { "@type": "Question", "name": "Você atende quem mora fora do Brasil?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Sim. São mais de 800 atendimentos pelo mundo, e os valores também estão em euro e libra." } },
-          { "@type": "Question", "name": "Dá para fazer uma leitura no fim de semana?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Sim, em dias em que não há atendimento regular, como fins de semana, é cobrada uma taxa de urgência de R$ 40 (€ 9,00 ou £ 7,50)." } },
-          { "@type": "Question", "name": "Quais trabalhos de magia você não faz?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Chore aos meus pés, amarração, virada de cabeça e qualquer magia que interfira no livre-arbítrio de outra pessoa." } },
-          { "@type": "Question", "name": "O que é a Mentoria Raízes?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Uma mentoria autoral que mistura tarô e as técnicas do ThetaHealing, em 4 encontros com 15 dias de intervalo, para fortalecer a sua essência, a sua raiz e a conexão com os seus ancestrais." } }
-        ]
       }
     ]
   }
   </script>
 </head>
 <body>
-  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<div style="font-family:'Nunito Sans',system-ui,sans-serif;color:#2B1533;background:linear-gradient(160deg,#FFE3EC 0%,#EBDDFB 18%,#D8ECFF 36%,#DCF7E8 52%,#FFF4D6 68%,#FFE0D6 82%,#EBDDFB 100%);overflow-x:clip;line-height:1.5">
 
-  <!-- Símbolo de estrela reaproveitado em todo o site -->
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-    <symbol id="estrela" viewBox="0 0 24 24"><path d="M12 0 L14 10 L24 12 L14 14 L12 24 L10 14 L0 12 L10 10Z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></symbol>
-  </svg>
+<!-- NAV -->
+<header style="position:sticky;top:10px;z-index:20;padding:12px 14px 0">
+<div style="max-width:1088px;margin:0 auto;position:relative">
+<div style="background:rgba(251,246,238,.93);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid #F4A9CB;border-radius:24px;box-shadow:0 6px 18px rgba(43,21,51,.10);padding:5px 8px 5px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;box-sizing:border-box">
+<a href="#topo" style="display:flex;align-items:center;gap:10px;font-family:Fraunces,serif;font-weight:400;font-size:24px;color:#4A1E5E;text-decoration:none;white-space:nowrap">
+<svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" style="flex:none"><path d="M12 0 L14 10 L24 12 L14 14 L12 24 L10 14 L0 12 L10 10Z" fill="none" stroke="#8E2C7A" stroke-width="1.3" stroke-linejoin="round"></path></svg>
+Oráculo da Nayô</a>
+<button type="button" id="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu" style="flex:none;width:44px;height:44px;border-radius:50%;border:0;background:transparent;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:0">
+<span style="display:block;width:22px;height:2px;background:#5B3A73;border-radius:2px"></span>
+<span style="display:block;width:22px;height:2px;background:#5B3A73;border-radius:2px"></span>
+<span style="display:block;width:22px;height:2px;background:#5B3A73;border-radius:2px"></span>
+</button>
+</div>
+<div id="menu" hidden>
+<nav aria-label="Menu principal" style="position:absolute;right:0;top:62px;width:min(300px,100%);background:#fbf6ee;border:1px solid #F4A9CB;border-radius:14px;padding:10px;box-shadow:0 12px 30px rgba(43,21,51,.18);box-sizing:border-box">
+<a href="#passo-magia" data-go="magia" style="display:block;width:100%;text-align:left;background:transparent;border:0;cursor:pointer;padding:13px 18px;border-radius:12px;font:700 17px 'Nunito Sans',sans-serif;color:#2B1533;min-height:44px;text-decoration:none;box-sizing:border-box">Trabalhos energéticos</a><a href="#passo-rapida" data-go="rapida" style="display:block;width:100%;text-align:left;background:transparent;border:0;cursor:pointer;padding:13px 18px;border-radius:12px;font:700 17px 'Nunito Sans',sans-serif;color:#2B1533;min-height:44px;text-decoration:none;box-sizing:border-box">Tarô</a><a href="#passo-raizes" data-go="raizes" style="display:block;width:100%;text-align:left;background:transparent;border:0;cursor:pointer;padding:13px 18px;border-radius:12px;font:700 17px 'Nunito Sans',sans-serif;color:#2B1533;min-height:44px;text-decoration:none;box-sizing:border-box">Mentoria Raízes</a><a href="#passo-ebooks" data-go="ebooks" style="display:block;width:100%;text-align:left;background:transparent;border:0;cursor:pointer;padding:13px 18px;border-radius:12px;font:700 17px 'Nunito Sans',sans-serif;color:#2B1533;min-height:44px;text-decoration:none;box-sizing:border-box">E-books</a><a href="#contato" style="display:block;width:100%;text-align:left;background:transparent;border:0;cursor:pointer;padding:13px 18px;border-radius:12px;font:700 17px 'Nunito Sans',sans-serif;color:#2B1533;min-height:44px;text-decoration:none;box-sizing:border-box">Contato</a>
+</nav>
+</div>
+</div>
+</header>
 
-  <!-- ===== Cabeçalho ===== -->
-  <header class="topo">
-    <div class="topo-barra">
-      <a class="marca" href="#inicio" aria-label="Oráculo da Nayô, voltar ao início">
-        <svg aria-hidden="true" style="color:#c9973a"><use href="#estrela"/></svg>
-        Oráculo da Nayô
-      </a>
-      <button class="menu-botao" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span></button>
-      <nav aria-label="Menu principal">
-        <ul class="menu" id="menu">
-          <li><a href="#taro" data-aba="rapida">Tarô</a></li>
-          <li><a href="#energia" data-aba="magia">Trabalhos energéticos</a></li>
-          <li><a href="#raizes" data-aba="raizes">Mentoria Raízes</a></li>
-          <li><a href="#materiais" data-aba="materiais">E-books</a></li>
-          <li><a href="#sobre">Sobre</a></li>
-          <li><a class="btn btn-escuro" href="#contato">Contato</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
+<main id="conteudo">
+<!-- HERO -->
+<div id="topo" style="position:relative;padding:56px 24px 44px;text-align:center;overflow:hidden">
+<div aria-hidden="true" style="position:absolute;left:-120px;top:120px;width:420px;height:260px;border-radius:50%;background:radial-gradient(closest-side,#E9C7D3,rgba(233,199,211,0));opacity:.8"></div>
+<div aria-hidden="true" style="position:absolute;right:-140px;top:40px;width:460px;height:300px;border-radius:50%;background:radial-gradient(closest-side,#CFE0D2,rgba(207,224,210,0));opacity:.8"></div>
+<div style="position:relative;max-width:760px;margin:0 auto">
+<h1 style="font-family:Fraunces,serif;font-weight:300;font-size:30px;line-height:1.55;letter-spacing:-0.01em;margin:0 0 18px;color:#2B1533;text-wrap:balance">Conecte-se com<br><span style="font-family:Fraunces,serif;font-style:italic;font-weight:500;font-size:1.08em;color:#4A1E5E">a sua energia</span><br>e faça escolhas com mais clareza.</h1>
+<p style="font-family:Nunito Sans,system-ui,sans-serif;font-weight:400;font-size:18px;line-height:1.5;color:#5e4560;margin:0 auto;max-width:420px;text-wrap:balance">Perguntei ao tarô como ter uma vida leve, e ele me mostrou o caminho.</p><div aria-hidden="true" style="display:flex;align-items:center;justify-content:center;gap:12px;margin:26px auto 0;max-width:260px"><span style="flex:1;height:1px;background:linear-gradient(90deg,rgba(142,44,122,0),#8E2C7A)"></span><svg width="16" height="16" viewBox="0 0 24 24"><path d="M12 0 L14 10 L24 12 L14 14 L12 24 L10 14 L0 12 L10 10Z" fill="none" stroke="#8E2C7A" stroke-width="1.3" stroke-linejoin="round"></path></svg><span style="flex:1;height:1px;background:linear-gradient(90deg,#8E2C7A,rgba(142,44,122,0))"></span></div>
+</div>
+</div>
 
-  <main id="conteudo">
+<!-- JORNADA -->
+<div style="max-width:640px;margin:0 auto;padding:0 24px 40px">
+<div style="text-align:center;font-size:13px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:#4A1E5E;margin:0 0 12px">Como posso te ajudar</div><h2 style="font-family:Fraunces,serif;font-weight:400;font-size:32px;text-align:center;margin:0 0 14px;line-height:1.7"><span style="font-family:Fraunces,serif;font-style:italic;font-weight:500;font-size:1.08em;color:#4A1E5E">O que você</span><br><span style="font-family:Fraunces,serif;font-style:italic;font-weight:500;font-size:1.08em;color:#4A1E5E">está procurando?</span></h2>
+<p style="text-align:center;color:#5e4560;margin:0 0 34px;font-size:16px">Como a lua, o caminho cresce aos poucos. Cada etapa é uma carta: toque para abrir.</p>
+<div style="position:relative">
+<div aria-hidden="true" style="position:absolute;left:23px;top:24px;bottom:12px;width:2px;background:#4A1E5E;opacity:.85"></div>
+<div id="passo-ebooks" style="position:relative;padding-bottom:30px;scroll-margin-top:84px">
+<div style="display:flex;gap:16px;align-items:flex-start">
+<div style="flex:none;width:48px;display:flex;justify-content:center;position:relative;z-index:1"><svg aria-hidden="true" width="44" height="44" viewBox="0 0 44 44" style="display:block"><circle cx="22" cy="22" r="19" fill="#F7EEDD" stroke="#4A1E5E" stroke-width="1.6"></circle></svg></div>
+<button type="button" data-tab="ebooks" aria-expanded="false" aria-controls="painel-ebooks" style="flex:1;min-width:0;position:relative;cursor:pointer;font-family:inherit;color:#2B1533;background:#DB86A6;border:0;border-radius:14px;padding:30px 22px 26px;text-align:center;box-shadow:0 8px 20px rgba(43,21,51,.14)">
+<span aria-hidden="true" style="position:absolute;inset:8px;border:1px solid rgba(43,21,51,.30);border-radius:9px;pointer-events:none"></span>
+<span style="display:block;font-family:Fraunces,serif;font-size:15px;letter-spacing:.3em;color:#5B3A73;margin:0 0 12px">I</span>
+<svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" style="display:block;margin:0 auto"><path d="M12 0 L14 10 L24 12 L14 14 L12 24 L10 14 L0 12 L10 10Z" fill="none" stroke="#5B3A73" stroke-width="1.3" stroke-linejoin="round"></path></svg>
+<span style="display:block;font-family:Fraunces,serif;font-weight:400;font-size:24px;line-height:1.2;margin:14px 0 8px">E-books</span>
+<span style="display:block;font-size:16px;line-height:1.4;color:#4A3550">E-book e guia, vendidos pela Hotmart.</span>
+<span style="display:block;margin-top:18px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#5B3A73">Toque para abrir</span>
+</button>
+</div>
+<div>
+<div data-if id="painel-ebooks" data-painel="ebooks" hidden>
+<div class="painel" style="margin-top:20px;background:radial-gradient(ellipse 80% 45% at 50% 0%,rgba(219,134,166,.20),#FBF6EE 70%);border-radius:14px;padding:44px 28px;border:1.5px solid #F4A9CB;border-top:8px solid #DB86A6">
+<div style="max-width:760px;margin:0 auto;text-align:center">
+<h3 style="font-family:Fraunces,serif;font-weight:400;font-size:28px;margin:0 0 10px">E-books</h3>
+<p style="font-size:18px;color:#5e4560;margin:0 auto 28px;max-width:560px">Materiais autorais para você aprofundar no seu tempo, vendidos pela Hotmart.</p>
+<div style="display:flex;flex-wrap:wrap;gap:28px;justify-content:center;align-items:flex-start"><div style="flex:1 1 240px;max-width:280px;display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center"><div data-picture-slot="" style="width:100%;max-width:200px;aspect-ratio:3 / 4;border-radius:12px;background:#F9DCEA;display:flex;align-items:center;justify-content:center;font-weight:700;color:#2B1533;font-size:14px;box-sizing:border-box;padding:8px">Capa do e-book</div><div style="font-family:Fraunces,serif;font-weight:400;font-size:20px;line-height:1.25">E-book: Como entender a sua energia quando você dá um salto quântico</div><a class="btn" href="https://wa.me/5513997825213?text=Oi%20Nay%C3%B4%2C%20quero%20o%20e-book%20sobre%20salto%20qu%C3%A2ntico." target="_blank" rel="noopener" style="display:inline-block;background:#5B3A73;color:#f7eedd;border:1.5px solid #F4A9CB;text-decoration:none;font-weight:700;padding:15px 30px;border-radius:12px;font-size:17px;min-height:44px;box-sizing:border-box">Pedir pelo WhatsApp</a></div><div style="flex:1 1 240px;max-width:280px;display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center"><img src="assets/img/guia-valide-sua-vida-dos-sonhos.webp" width="700" height="700" loading="lazy" decoding="async" alt="Capa do guia Valide sua vida dos sonhos, por Nayara Oliveira" style="width:100%;max-width:200px;aspect-ratio:1 / 1;object-fit:cover;border-radius:12px;display:block;box-shadow:0 10px 24px rgba(43,21,51,.25);height:auto"><div style="font-family:Fraunces,serif;font-weight:400;font-size:20px;line-height:1.25">Guia: Valide sua vida dos sonhos</div><div style="font-size:15px;color:#5e4560;line-height:1.45;margin-top:-6px">O guia prático para se aplaudir e cocriar a realidade que você já está vivendo.</div><a class="btn" href="https://pay.hotmart.com/U108941999A" target="_blank" rel="noopener" style="display:inline-block;background:#5B3A73;color:#f7eedd;border:1.5px solid #F4A9CB;text-decoration:none;font-weight:700;padding:15px 30px;border-radius:12px;font-size:17px;min-height:44px;box-sizing:border-box">Ver na Hotmart</a></div></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="passo-rapida" style="position:relative;padding-bottom:30px;scroll-margin-top:84px">
+<div style="display:flex;gap:16px;align-items:flex-start">
+<div style="flex:none;width:48px;display:flex;justify-content:center;position:relative;z-index:1"><svg aria-hidden="true" width="44" height="44" viewBox="0 0 44 44" style="display:block"><circle cx="22" cy="22" r="19" fill="#F7EEDD" stroke="#4A1E5E" stroke-width="1.6"></circle><path d="M22 3 A19 19 0 0 0 22 41 A10 19 0 0 1 22 3Z" fill="#4A1E5E"></path></svg></div>
+<button type="button" data-tab="rapida" aria-expanded="false" aria-controls="painel-rapida" style="flex:1;min-width:0;position:relative;cursor:pointer;font-family:inherit;color:#2B1533;background:#E39466;border:0;border-radius:14px;padding:30px 22px 26px;text-align:center;box-shadow:0 8px 20px rgba(43,21,51,.14)">
+<span aria-hidden="true" style="position:absolute;inset:8px;border:1px solid rgba(43,21,51,.30);border-radius:9px;pointer-events:none"></span>
+<span style="display:block;font-family:Fraunces,serif;font-size:15px;letter-spacing:.3em;color:#5B3A73;margin:0 0 12px">II</span>
+<svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" style="display:block;margin:0 auto"><path d="M12 0 L14 10 L24 12 L14 14 L12 24 L10 14 L0 12 L10 10Z" fill="none" stroke="#5B3A73" stroke-width="1.3" stroke-linejoin="round"></path></svg>
+<span style="display:block;font-family:Fraunces,serif;font-weight:400;font-size:24px;line-height:1.2;margin:14px 0 8px">Uma resposta rápida</span>
+<span style="display:block;font-size:16px;line-height:1.4;color:#4A3550">Leituras de sim ou não.</span>
+<span style="display:block;margin-top:18px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#5B3A73">Toque para abrir</span>
+</button>
+</div>
+<div>
+<div data-if id="painel-rapida" data-painel="rapida" hidden>
+<div class="painel" style="margin-top:20px;background:radial-gradient(ellipse 80% 45% at 50% 0%,rgba(227,148,102,.20),#FBF6EE 70%);border-radius:14px;padding:44px 28px;border:1.5px solid #F4A9CB;border-top:8px solid #E39466">
+<div style="max-width:560px;margin:0 auto">
+<h3 style="font-family:Fraunces,serif;font-weight:400;font-size:28px;margin:0 0 8px;text-align:center">Uma resposta rápida</h3>
+<p style="text-align:center;color:#5e4560;font-size:18px;margin:0 0 22px">Leituras de sim ou não: orientação direta para as dúvidas do momento.</p>
+<div style="display:flex;justify-content:center;gap:8px;margin-bottom:26px;flex-wrap:wrap">
+<button type="button" data-moeda="brl" aria-pressed="true" style="font:700 16px Nunito Sans,sans-serif;min-height:44px;padding:0 22px;border-radius:12px;border:2px solid #2B1533;cursor:pointer;background:#5B3A73;color:#f7eedd;">R$ Real</button><button type="button" data-moeda="eur" aria-pressed="false" style="font:700 16px Nunito Sans,sans-serif;min-height:44px;padding:0 22px;border-radius:12px;border:2px solid #2B1533;cursor:pointer;background:transparent;color:#2B1533;">€ Euro</button><button type="button" data-moeda="gbp" aria-pressed="false" style="font:700 16px Nunito Sans,sans-serif;min-height:44px;padding:0 22px;border-radius:12px;border:2px solid #2B1533;cursor:pointer;background:transparent;color:#2B1533;">£ Libra</button>
+</div>
+<div style="background:#f7eedd;border-radius:14px;padding:30px">
+<div style="display:flex;flex-direction:column;gap:12px;font-size:20px">
+<div style="display:flex;justify-content:space-between;border-bottom:1px dashed #e8d5b9;padding-bottom:10px"><span>1 pergunta</span><b><span data-preco="q1">R$ 15</span></b></div>
+<div style="display:flex;justify-content:space-between;border-bottom:1px dashed #e8d5b9;padding-bottom:10px"><span>3 perguntas</span><b><span data-preco="q3">R$ 40</span></b></div>
+<div style="display:flex;justify-content:space-between"><span>5 perguntas</span><b><span data-preco="q5">R$ 65</span></b></div>
+</div>
+<div style="margin-top:20px;padding-top:16px;border-top:1px dashed #e8d5b9"><div style="font-weight:700;margin-bottom:6px">Como funciona</div><ul style="margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px;color:#5e4560;font-size:16px"><li>Envie nome completo e data de nascimento (e os dados da outra pessoa, se for o caso).</li><li>Eu confirmo o horário e envio a resposta em foto + áudio, direta e sem troca.</li></ul></div><a class="btn" href="https://wa.me/5513997825213?text=Oi%20Nay%C3%B4%2C%20quero%20fazer%20minhas%20perguntas%20ao%20tar%C3%B4." target="_blank" rel="noopener" style="display:block;text-align:center;margin-top:26px;background:#5B3A73;color:#f7eedd;border:1.5px solid #F4A9CB;text-decoration:none;font-weight:700;padding:14px;border-radius:12px;min-height:44px;box-sizing:border-box">Fazer minhas perguntas</a>
+</div>
+<div style="max-width:560px;margin:20px auto 0;background:#f7eedd;border-radius:12px;padding:4px 10px;box-sizing:border-box"><button type="button" data-regras aria-expanded="false" style="width:100%;display:flex;justify-content:space-between;align-items:center;min-height:52px;padding:0 14px;background:transparent;border:0;cursor:pointer;font:700 17px 'Nunito Sans',sans-serif;color:#2B1533"><span>Agendamento e pagamento</span><span style="font-size:22px"><span data-regras-icone>+</span></span></button><div data-if data-regras-lista hidden><ul style="margin:0;padding:4px 14px 18px 34px;display:flex;flex-direction:column;gap:8px;color:#5e4560;font-size:16px"><li>Agendamento mediante o pagamento: ele garante o seu horário, que segue a ordem de agendamento.</li><li>Precisa de uma leitura em um dia em que eu não atendo, como um fim de semana? Cobro uma taxa de urgência de <span data-preco="urg">R$ 40</span>.</li><li>Pagamento: Pix (Brasil) ou Wise/PayPal (euro e libra). Me chame no WhatsApp para receber as chaves.</li></ul></div></div>
+<div style="max-width:560px;margin:24px auto 0;background:#f7eedd;border-radius:12px;padding:12px;box-sizing:border-box"><img src="assets/img/depoimentos/depoimento-7.webp" width="700" height="328" loading="lazy" decoding="async" alt="Depoimento de cliente: Primeira vez que tive minha consulta e eu amei! Não imaginava que Tarot fosse assim, tirou todas as minhas dúvidas, e você foi maravilhosa e atenciosa!" style="display:block;width:100%;height:auto;border-radius:12px"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="passo-profunda" style="position:relative;padding-bottom:30px;scroll-margin-top:84px">
+<div style="display:flex;gap:16px;align-items:flex-start">
+<div style="flex:none;width:48px;display:flex;justify-content:center;position:relative;z-index:1"><svg aria-hidden="true" width="44" height="44" viewBox="0 0 44 44" style="display:block"><circle cx="22" cy="22" r="19" fill="#F7EEDD" stroke="#4A1E5E" stroke-width="1.6"></circle><path d="M22 3 A19 19 0 0 0 22 41 Z" fill="#4A1E5E"></path></svg></div>
+<button type="button" data-tab="profunda" aria-expanded="false" aria-controls="painel-profunda" style="flex:1;min-width:0;position:relative;cursor:pointer;font-family:inherit;color:#2B1533;background:#7BA7D2;border:0;border-radius:14px;padding:30px 22px 26px;text-align:center;box-shadow:0 8px 20px rgba(43,21,51,.14)">
+<span aria-hidden="true" style="position:absolute;inset:8px;border:1px solid rgba(43,21,51,.30);border-radius:9px;pointer-events:none"></span>
+<span style="display:block;font-family:Fraunces,serif;font-size:15px;letter-spacing:.3em;color:#5B3A73;margin:0 0 12px">III</span>
+<svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" style="display:block;margin:0 auto"><path d="M12 0 L14 10 L24 12 L14 14 L12 24 L10 14 L0 12 L10 10Z" fill="none" stroke="#5B3A73" stroke-width="1.3" stroke-linejoin="round"></path></svg>
+<span style="display:block;font-family:Fraunces,serif;font-weight:400;font-size:24px;line-height:1.2;margin:14px 0 8px">Uma leitura profunda</span>
+<span style="display:block;font-size:16px;line-height:1.4;color:#4A3550">Leitura completa, no tema que você escolher.</span>
+<span style="display:block;margin-top:18px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#5B3A73">Toque para abrir</span>
+</button>
+</div>
+<div>
+<div data-if id="painel-profunda" data-painel="profunda" hidden>
+<div class="painel" style="margin-top:20px;background:radial-gradient(ellipse 80% 45% at 50% 0%,rgba(123,167,210,.20),#FBF6EE 70%);border-radius:14px;padding:44px 28px;border:1.5px solid #F4A9CB;border-top:8px solid #7BA7D2">
+<h3 style="font-family:Fraunces,serif;font-weight:400;font-size:28px;margin:0 0 8px;text-align:center">Uma leitura profunda</h3>
+<p style="text-align:center;color:#5e4560;font-size:18px;margin:0 auto 22px;max-width:560px">Leitura completa, no tema que você escolher: amor, relacionamentos, vida financeira, o que fizer sentido para você.</p>
+<div style="display:flex;justify-content:center;gap:8px;margin-bottom:28px;flex-wrap:wrap">
+<button type="button" data-moeda="brl" aria-pressed="true" style="font:700 16px Nunito Sans,sans-serif;min-height:44px;padding:0 22px;border-radius:12px;border:2px solid #2B1533;cursor:pointer;background:#5B3A73;color:#f7eedd;">R$ Real</button><button type="button" data-moeda="eur" aria-pressed="false" style="font:700 16px Nunito Sans,sans-serif;min-height:44px;padding:0 22px;border-radius:12px;border:2px solid #2B1533;cursor:pointer;background:transparent;color:#2B1533;">€ Euro</button><button type="button" data-moeda="gbp" aria-pressed="false" style="font:700 16px Nunito Sans,sans-serif;min-height:44px;padding:0 22px;border-radius:12px;border:2px solid #2B1533;cursor:pointer;background:transparent;color:#2B1533;">£ Libra</button>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:20px;align-items:stretch;max-width:860px;margin:0 auto">
+<div style="flex:1 1 340px;background:#5B3A73;color:#f7eedd;border-radius:14px;padding:30px;box-sizing:border-box">
+<div style="display:inline-block;background:#8E2C7A;color:#f7eedd;font-weight:700;font-size:14px;padding:5px 14px;border-radius:12px;margin-bottom:12px">Mais completa</div>
+<div style="font-family:Fraunces,serif;font-weight:400;font-size:22px">Consulta de 1 hora por vídeo</div>
+<div style="color:#f3e6d3;margin:6px 0 14px">Para quem quer ver as cartas, conversar e perguntar.</div>
+<div style="font-family:Fraunces,serif;font-weight:400;font-size:44px;color:#F4A9CB"><span data-preco="v60">R$ 140</span></div>
+<ul style="margin:14px 0 0;padding-left:20px;color:#f3e6d3;font-size:17px;display:flex;flex-direction:column;gap:6px">
+<li>Acompanha a tiragem ao vivo e escolhe o tema</li>
+</ul>
+<div style="margin-top:16px;background:rgba(244,169,203,.2);border:1px solid rgba(244,169,203,.5);border-radius:12px;padding:12px 16px;font-weight:700;display:flex;gap:10px;align-items:center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" style="flex:none"><path d="M12 0 L14 10 L24 12 L14 14 L12 24 L10 14 L0 12 L10 10Z" fill="none" stroke="#F4A9CB" stroke-width="1.3" stroke-linejoin="round"></path></svg><span>Bônus: 1 mês do Oráculo da Consciência, o clubinho da Nayô</span></div>
+<div style="margin-top:20px;padding-top:16px;border-top:1px dashed rgba(255,255,255,.28)"><div style="font-weight:700;margin-bottom:6px">Como funciona</div><ul style="margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px;color:#f3e6d3;font-size:16px"><li>Depois do pagamento, combinamos a data e o horário.</li></ul></div><a class="btn" href="https://wa.me/5513997825213?text=Oi%20Nay%C3%B4%2C%20quero%20marcar%20minha%20consulta%20de%201%20hora%20por%20v%C3%ADdeo." target="_blank" rel="noopener" style="display:block;text-align:center;margin-top:20px;background:#8E2C7A;color:#f7eedd;text-decoration:none;font-weight:700;padding:14px;border-radius:12px;min-height:44px;box-sizing:border-box">Agendar minha consulta</a>
+</div>
+<div style="flex:1 1 340px;background:#f7eedd;border-radius:14px;padding:30px;box-sizing:border-box">
+<div style="font-family:Fraunces,serif;font-weight:400;font-size:22px;margin-top:38px">Consulta de 30 minutos</div>
+<div style="color:#5e4560;margin:6px 0 14px">Para ouvir a leitura com calma.</div>
+<div style="font-family:Fraunces,serif;font-weight:400;font-size:44px;color:#34648F"><span data-preco="a30">R$ 80</span></div>
+<ul style="margin:14px 0 0;padding-left:20px;color:#5e4560;font-size:17px;display:flex;flex-direction:column;gap:6px">
+<li>Leitura completa em áudio</li>
+<li>Você escolhe o tema</li>
+</ul>
+<div style="margin-top:20px;padding-top:16px;border-top:1px dashed #e8d5b9"><div style="font-weight:700;margin-bottom:6px">Como funciona</div><ul style="margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px;color:#5e4560;font-size:16px"><li>Envie nome completo e data de nascimento (e os dados da outra pessoa, se for o caso).</li><li>Combinamos o horário e você recebe a leitura em foto + áudio.</li></ul></div><a class="btn" href="https://wa.me/5513997825213?text=Oi%20Nay%C3%B4%2C%20quero%20marcar%20minha%20consulta%20de%2030%20minutos." target="_blank" rel="noopener" style="display:block;text-align:center;margin-top:20px;background:#5B3A73;color:#f7eedd;border:1.5px solid #F4A9CB;text-decoration:none;font-weight:700;padding:14px;border-radius:12px;min-height:44px;box-sizing:border-box">Quero minha leitura</a>
+</div>
+</div>
+<div style="max-width:860px;margin:20px auto 0;background:#f7eedd;border-radius:12px;padding:4px 10px;box-sizing:border-box"><button type="button" data-regras aria-expanded="false" style="width:100%;display:flex;justify-content:space-between;align-items:center;min-height:52px;padding:0 14px;background:transparent;border:0;cursor:pointer;font:700 17px 'Nunito Sans',sans-serif;color:#2B1533"><span>Agendamento e pagamento</span><span style="font-size:22px"><span data-regras-icone>+</span></span></button><div data-if data-regras-lista hidden><ul style="margin:0;padding:4px 14px 18px 34px;display:flex;flex-direction:column;gap:8px;color:#5e4560;font-size:16px"><li>Agendamento mediante o pagamento: ele garante o seu horário, que segue a ordem de agendamento.</li><li>Precisa de uma leitura em um dia em que eu não atendo, como um fim de semana? Cobro uma taxa de urgência de <span data-preco="urg">R$ 40</span>.</li><li>Pagamento: Pix (Brasil) ou Wise/PayPal (euro e libra). Me chame no WhatsApp para receber as chaves.</li></ul></div></div>
+<div style="max-width:560px;margin:24px auto 0;background:#f7eedd;border-radius:12px;padding:12px;box-sizing:border-box"><img src="assets/img/depoimentos/depoimento-5.webp" width="700" height="266" loading="lazy" decoding="async" alt="Depoimento de cliente: Fiz minha primeira leitura com você e nem esperava que fosse bater tanto, mas bateu tudo! Fiquei impressionada, esse ano vou repetir, pode ter certeza." style="display:block;width:100%;height:auto;border-radius:12px"></div>
+</div>
+</div>
+</div>
+</div>
+<div id="passo-magia" style="position:relative;padding-bottom:30px;scroll-margin-top:84px">
+<div style="display:flex;gap:16px;align-items:flex-start">
+<div style="flex:none;width:48px;display:flex;justify-content:center;position:relative;z-index:1"><svg aria-hidden="true" width="44" height="44" viewBox="0 0 44 44" style="display:block"><circle cx="22" cy="22" r="19" fill="#F7EEDD" stroke="#4A1E5E" stroke-width="1.6"></circle><path d="M22 3 A19 19 0 0 0 22 41 A10 19 0 0 0 22 3Z" fill="#4A1E5E"></path></svg></div>
+<button type="button" data-tab="magia" aria-expanded="false" aria-controls="painel-magia" style="flex:1;min-width:0;position:relative;cursor:pointer;font-family:inherit;color:#2B1533;background:#A68ACB;border:0;border-radius:14px;padding:30px 22px 26px;text-align:center;box-shadow:0 8px 20px rgba(43,21,51,.14)">
+<span aria-hidden="true" style="position:absolute;inset:8px;border:1px solid rgba(43,21,51,.30);border-radius:9px;pointer-events:none"></span>
+<span style="display:block;font-family:Fraunces,serif;font-size:15px;letter-spacing:.3em;color:#5B3A73;margin:0 0 12px">IV</span>
+<svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" style="display:block;margin:0 auto"><path d="M12 0 L14 10 L24 12 L14 14 L12 24 L10 14 L0 12 L10 10Z" fill="none" stroke="#5B3A73" stroke-width="1.3" stroke-linejoin="round"></path></svg>
+<span style="display:block;font-family:Fraunces,serif;font-weight:400;font-size:24px;line-height:1.2;margin:14px 0 8px">Um trabalho energético</span>
+<span style="display:block;font-size:16px;line-height:1.4;color:#4A3550">Magia e alinhamento energético, feitos para você.</span>
+<span style="display:block;margin-top:18px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#5B3A73">Toque para abrir</span>
+</button>
+</div>
+<div>
+<div data-if id="painel-magia" data-painel="magia" hidden>
+<div class="painel" style="margin-top:20px;background:radial-gradient(ellipse 80% 45% at 50% 0%,rgba(166,138,203,.20),#FBF6EE 70%);border-radius:14px;padding:44px 28px;border:1.5px solid #F4A9CB;border-top:8px solid #A68ACB">
+<div style="max-width:900px;margin:0 auto">
+<h3 style="font-family:Fraunces,serif;font-weight:400;font-size:28px;margin:0 0 10px;text-align:center">Trabalhos energéticos</h3>
+<p style="text-align:center;color:#5e4560;font-size:18px;margin:0 auto 22px;max-width:600px">Magia e alinhamento energético, feitos para você.</p>
+<div style="display:flex;justify-content:center;gap:8px;margin-bottom:26px;flex-wrap:wrap"><button type="button" data-sub="ali" aria-pressed="true" style="font:700 16px Nunito Sans,sans-serif;min-height:44px;padding:0 22px;border-radius:12px;border:2px solid #2B1533;cursor:pointer;background:#5B3A73;color:#f7eedd;">Alinhamento energético</button><button type="button" data-sub="mag" aria-pressed="false" style="font:700 16px Nunito Sans,sans-serif;min-height:44px;padding:0 22px;border-radius:12px;border:2px solid #2B1533;cursor:pointer;background:transparent;color:#2B1533;">Magia</button></div>
+<div data-if data-subpainel="ali">
+<div style="max-width:640px;margin:0 auto;background:#f7eedd;border-radius:14px;padding:30px;box-sizing:border-box">
+<div style="font-family:Fraunces,serif;font-weight:400;font-size:24px;margin-bottom:8px">Alinhamento energético</div>
+<p style="color:#5e4560;font-size:17px;margin:0 0 16px">Para quando você sente que algo está fora do lugar: desmotivação, cansaço ou medo há semanas.</p>
+<div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px"><button type="button" data-moeda="brl" aria-pressed="true" style="font:700 16px Nunito Sans,sans-serif;min-height:44px;padding:0 22px;border-radius:12px;border:2px solid #2B1533;cursor:pointer;background:#5B3A73;color:#f7eedd;">R$ Real</button><button type="button" data-moeda="eur" aria-pressed="false" style="font:700 16px Nunito Sans,sans-serif;min-height:44px;padding:0 22px;border-radius:12px;border:2px solid #2B1533;cursor:pointer;background:transparent;color:#2B1533;">€ Euro</button><button type="button" data-moeda="gbp" aria-pressed="false" style="font:700 16px Nunito Sans,sans-serif;min-height:44px;padding:0 22px;border-radius:12px;border:2px solid #2B1533;cursor:pointer;background:transparent;color:#2B1533;">£ Libra</button></div>
+<div style="font-family:Fraunces,serif;font-weight:400;font-size:44px;color:#6B4A94"><span data-preco="ali">R$ 110</span></div>
+<div style="margin-top:20px;padding-top:16px;border-top:1px dashed #e8d5b9"><div style="font-weight:700;margin-bottom:6px">Como funciona</div><ul style="margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px;color:#5e4560;font-size:16px"><li>Eu meço a sua frequência com o pêndulo e os gráficos energéticos.</li><li>Confiro o alinhamento dos seus chakras.</li><li>Faço limpeza, corte energético e reprogramação com os comandos do ThetaHealing.</li></ul></div>
+<p style="color:#5e4560;font-size:16px;margin:16px 0 0">Rápido e sem precisar estar presente: você recebe foto + áudio com a reprogramação do dia. Pode vir com um bônus, como chá, suco ou meditação.</p>
+<a class="btn" href="https://wa.me/5513997825213?text=Oi%20Nay%C3%B4%2C%20quero%20marcar%20meu%20alinhamento%20energ%C3%A9tico." target="_blank" rel="noopener" style="display:block;text-align:center;margin-top:22px;background:#5B3A73;color:#f7eedd;border:1.5px solid #F4A9CB;text-decoration:none;font-weight:700;padding:14px;border-radius:12px;min-height:44px;box-sizing:border-box">Quero meu alinhamento energético</a>
+</div>
+</div>
+<div data-if data-subpainel="mag" hidden>
+<p style="text-align:center;color:#5e4560;font-size:18px;margin:0 auto 24px;max-width:600px">Eu trabalho com magia há bastante tempo. Cada trabalho é feito para você.</p>
+<h4 style="font-family:Fraunces,serif;font-weight:400;font-size:24px;margin:0 0 16px;text-align:center">O que você precisa saber antes de fechar uma magia comigo</h4>
+<div style="display:flex;flex-wrap:wrap;gap:16px;margin-bottom:16px">
+<div style="flex:1 1 300px;background:#f7eedd;border-radius:12px;padding:26px;box-sizing:border-box">
+<div style="font-family:Fraunces,serif;font-weight:400;font-size:22px;margin-bottom:6px">Livre-arbítrio é sagrado</div>
+<div style="color:#5e4560;font-size:17px">Eu não interfiro na vontade de ninguém.</div></div>
+<div style="flex:1 1 300px;background:#f7eedd;border-radius:12px;padding:26px;box-sizing:border-box">
+<div style="font-family:Fraunces,serif;font-weight:400;font-size:22px;margin-bottom:6px">Magias autorais</div>
+<div style="color:#5e4560;font-size:17px">Trabalho com magias e feitiços autorais, e nenhum é igual ao outro.</div></div>
+</div>
 
-    <!-- ===== Abertura ===== -->
-    <section class="hero" id="inicio" aria-labelledby="titulo-principal">
-      <div class="container">
-        <svg class="fases" viewBox="0 0 250 36" aria-hidden="true">
-          <circle cx="30" cy="18" r="14" fill="#c9973a"/><circle cx="38" cy="18" r="13" fill="#3a1f3d"/>
-          <circle cx="80" cy="18" r="14" fill="#c9973a"/><circle cx="89" cy="18" r="11" fill="#3a1f3d"/>
-          <circle cx="125" cy="18" r="16" fill="#b8862f"/>
-          <circle cx="170" cy="18" r="14" fill="#c9973a"/><circle cx="161" cy="18" r="11" fill="#3a1f3d"/>
-          <circle cx="220" cy="18" r="14" fill="#c9973a"/><circle cx="212" cy="18" r="13" fill="#3a1f3d"/>
-        </svg>
-        <p class="hero-local">Tarô online com Nayara Oliveira</p>
-        <h1 id="titulo-principal">Conecte-se com <em>a sua energia</em> e faça escolhas com mais clareza.</h1>
-        <p class="hero-frase">Perguntei ao tarô como ter uma vida leve, e ele me mostrou o caminho.</p>
-        <div class="hero-acoes">
-          <a class="btn btn-ouro" href="#atendimentos">Ver atendimentos</a>
-          <a class="btn btn-contorno" href="https://wa.me/5513997825213?text=Oi%20Nay%C3%B4%2C%20vim%20pelo%20site%20e%20quero%20ajuda%20para%20escolher%20meu%20atendimento." target="_blank" rel="noopener">Falar no WhatsApp</a>
-        </div>
-        <div class="divisor" aria-hidden="true"><span></span><svg class="estrela" style="color:#c9973a"><use href="#estrela"/></svg><span></span></div>
-      </div>
-    </section>
+<div style="background:#5B3A73;color:#f7eedd;border-radius:14px;padding:32px;margin-bottom:28px">
+<div style="font-family:Fraunces,serif;font-weight:400;font-size:22px;margin-bottom:12px">Trabalhos que eu e a minha egrégora não fazemos</div>
+<p style="font-size:17px;color:#f3e6d3;margin:0 0 12px">Chore aos meus pés, amarração, virada de cabeça e qualquer magia que interfira no livre-arbítrio de outra pessoa.</p>
+<p style="font-size:17px;color:#f3e6d3;margin:0 0 14px">Interferir na vontade de alguém por ego, porque você não foi correspondida ou levou um fora, traz consequências, e elas costumam voltar para quem fez.</p>
+<p style="font-family:Fraunces,serif;font-style:italic;font-weight:500;font-size:19px;color:#F4A9CB;margin:0">Se você faz ou já pensou em fazer esse tipo de magia, pense duas vezes.</p>
+</div>
 
-    <!-- ===== Atendimentos ===== -->
-    <section class="secao atendimentos" id="atendimentos" aria-labelledby="titulo-atendimentos">
-      <div class="container">
-        <p class="rotulo">Como posso te ajudar</p>
-        <h2 class="titulo-secao" id="titulo-atendimentos">O que você está procurando?</h2>
-        <div class="divisor" aria-hidden="true"><span></span><svg class="estrela" style="color:#c9973a"><use href="#estrela"/></svg><span></span></div>
-        <p class="intro">Toque em uma opção para ver os detalhes.</p>
+<h4 style="font-family:Fraunces,serif;font-weight:400;font-size:24px;margin:0 0 16px;text-align:center">Trabalhos que eu faço</h4>
+<div style="display:flex;flex-wrap:wrap;gap:16px;margin-bottom:22px">
+<div style="flex:1 1 250px;background:#f7eedd;border-radius:12px;padding:26px;box-sizing:border-box">
+<div style="font-family:Fraunces,serif;font-weight:400;font-size:22px;margin-bottom:6px">Magia dos enamorados</div>
+<div style="color:#5e4560;font-size:16px">Para quem já tem um relacionamento, mas briga demais e precisa de harmonia.</div></div>
+<div style="flex:1 1 250px;background:#f7eedd;border-radius:12px;padding:26px;box-sizing:border-box">
+<div style="font-family:Fraunces,serif;font-weight:400;font-size:22px;margin-bottom:6px">Autoadoçamento com Afrodite</div>
+<div style="color:#5e4560;font-size:16px">Para quem pensa sempre no outro e acaba esquecendo um pouco de si.</div></div>
+<div style="flex:1 1 250px;background:#f7eedd;border-radius:12px;padding:26px;box-sizing:border-box">
+<div style="font-family:Fraunces,serif;font-weight:400;font-size:22px;margin-bottom:6px">Corte de laço</div>
+<div style="color:#5e4560;font-size:16px">Para quem quer cortar e desfazer um laço ou corte energético.</div></div>
+</div>
+<p style="text-align:center;font-size:18px;color:#5e4560;margin:0 auto 8px;max-width:640px">Sempre trabalhando corpo, mente e espírito, porque quando essas três coisas não estão alinhadas, tudo padece.</p>
+<p style="text-align:center;font-family:Fraunces,serif;font-style:italic;font-size:19px;margin:0 auto 26px;max-width:640px">Toda magia é feita com consciência, então você também faz a sua parte para que tudo corra bem.</p>
+<div style="text-align:center">
+<a class="btn" href="https://wa.me/5513997825213?text=Oi%20Nay%C3%B4%2C%20quero%20saber%20mais%20informa%C3%A7%C3%B5es%20sobre%20a%20magia." target="_blank" rel="noopener" style="display:inline-block;background:#5B3A73;color:#f7eedd;border:1.5px solid #F4A9CB;text-decoration:none;font-weight:700;padding:15px 30px;border-radius:12px;font-size:17px;min-height:44px;box-sizing:border-box">Quero uma magia</a>
+<div style="margin-top:10px;font-size:15px;color:#6f5872">Valor sob consulta</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="passo-raizes" style="position:relative;padding-bottom:30px;scroll-margin-top:84px">
+<div style="display:flex;gap:16px;align-items:flex-start">
+<div style="flex:none;width:48px;display:flex;justify-content:center;position:relative;z-index:1"><svg aria-hidden="true" width="44" height="44" viewBox="0 0 44 44" style="display:block"><circle cx="22" cy="22" r="19" fill="#4A1E5E" stroke="#4A1E5E" stroke-width="1.6"></circle></svg></div>
+<button type="button" data-tab="raizes" aria-expanded="false" aria-controls="painel-raizes" style="flex:1;min-width:0;position:relative;cursor:pointer;font-family:inherit;color:#2B1533;background:#C98BB9;border:0;border-radius:14px;padding:30px 22px 26px;text-align:center;box-shadow:0 8px 20px rgba(43,21,51,.14)">
+<span aria-hidden="true" style="position:absolute;inset:8px;border:1px solid rgba(43,21,51,.30);border-radius:9px;pointer-events:none"></span>
+<span style="display:block;font-family:Fraunces,serif;font-size:15px;letter-spacing:.3em;color:#5B3A73;margin:0 0 12px">V</span>
+<svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" style="display:block;margin:0 auto"><path d="M12 0 L14 10 L24 12 L14 14 L12 24 L10 14 L0 12 L10 10Z" fill="none" stroke="#5B3A73" stroke-width="1.3" stroke-linejoin="round"></path></svg>
+<span style="display:block;font-family:Fraunces,serif;font-weight:400;font-size:24px;line-height:1.2;margin:14px 0 8px">Uma mudança de dentro para fora</span>
+<span style="display:block;font-size:16px;line-height:1.4;color:#4A3550">Mentoria Raízes: 4 encontros, com técnicas do ThetaHealing.</span>
+<span style="display:block;margin-top:18px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#5B3A73">Toque para abrir</span>
+</button>
+</div>
+<div>
+<div data-if id="painel-raizes" data-painel="raizes" hidden>
+<div class="painel" style="margin-top:20px;background:radial-gradient(ellipse 80% 45% at 50% 0%,rgba(201,139,185,.20),#FBF6EE 70%);border-radius:14px;padding:44px 28px;text-align:center;border-top:8px solid #C98BB9">
+<div style="max-width:960px;margin:0 auto">
+<h3 style="font-family:Fraunces,serif;font-weight:400;font-size:28px;margin:0 0 10px">Mentoria Raízes</h3>
+<p style="font-size:18px;color:#5e4560;margin:0 auto 12px;max-width:640px">Uma mentoria autoral que mistura tarô e as técnicas do ThetaHealing, para fortalecer a sua essência, a sua raiz, quem você é e os seus ancestrais.</p>
+<p style="font-size:16px;color:#6f5872;margin:0 auto 28px;max-width:640px">Ela nasceu como Despertar da Deusa, só para mulheres. Com o tempo, mais pessoas se interessaram, e hoje ela é a Mentoria Raízes.</p>
+<div style="display:inline-block;background:#5B3A73;color:#f7eedd;font-weight:700;font-size:15px;padding:8px 20px;border-radius:12px;margin-bottom:22px">4 encontros, com 15 dias de intervalo</div>
+<div style="max-width:520px;margin:6px auto 0;text-align:left">
+<div style="display:flex;gap:22px"><div style="display:flex;flex-direction:column;align-items:center;flex:none"><svg aria-hidden="true" width="56" height="56" viewBox="0 0 60 60" style="flex:none;display:block"><circle cx="30" cy="30" r="27" fill="none" stroke="#7A2E63" stroke-width="2.5"></circle></svg><div aria-hidden="true" style="width:2px;flex:1;min-height:36px;background:#8E2C7A;margin:8px 0 8px"></div></div><div style="padding-bottom:30px"><div style="font-size:15px;font-weight:700;color:#7A2E63;letter-spacing:.02em">Encontro 1</div><div style="font-family:Fraunces,serif;font-weight:400;font-size:26px;line-height:1.2;margin:4px 0 6px">Olhar para o que mudar</div><div style="color:#5e4560;font-size:16px;line-height:1.5">Vemos o que você quer transformar.</div></div></div>
+<div style="display:flex;gap:22px"><div style="display:flex;flex-direction:column;align-items:center;flex:none"><svg aria-hidden="true" width="56" height="56" viewBox="0 0 60 60" style="flex:none;display:block"><circle cx="30" cy="30" r="27" fill="none" stroke="#7A2E63" stroke-width="2.5"></circle><path d="M30 3 A27 27 0 0 0 30 57 Z" fill="#7A2E63"></path></svg><div aria-hidden="true" style="width:2px;flex:1;min-height:36px;background:#8E2C7A;margin:8px 0 8px"></div></div><div style="padding-bottom:30px"><div style="font-size:15px;font-weight:700;color:#7A2E63;letter-spacing:.02em">Encontro 2</div><div style="font-family:Fraunces,serif;font-weight:400;font-size:26px;line-height:1.2;margin:4px 0 6px">Alinhar e praticar</div><div style="color:#5e4560;font-size:16px;line-height:1.5">Você conta como foram os 15 dias e colocamos tudo em prática.</div></div></div>
+<div style="display:flex;gap:22px"><div style="display:flex;flex-direction:column;align-items:center;flex:none"><svg aria-hidden="true" width="56" height="56" viewBox="0 0 60 60" style="flex:none;display:block"><circle cx="30" cy="30" r="27" fill="none" stroke="#7A2E63" stroke-width="2.5"></circle><path d="M30 3 A27 27 0 1 0 30 57 A15 27 0 0 1 30 3Z" fill="#7A2E63"></path></svg><div aria-hidden="true" style="width:2px;flex:1;min-height:36px;background:#8E2C7A;margin:8px 0 8px"></div></div><div style="padding-bottom:30px"><div style="font-size:15px;font-weight:700;color:#7A2E63;letter-spacing:.02em">Encontro 3</div><div style="font-family:Fraunces,serif;font-weight:400;font-size:26px;line-height:1.2;margin:4px 0 6px">Abraçar as sombras</div><div style="color:#5e4560;font-size:16px;line-height:1.5">Olhamos com carinho para o que te trava, sem esconder a dor debaixo do tapete.</div></div></div>
+<div style="display:flex;gap:22px"><div style="display:flex;flex-direction:column;align-items:center;flex:none"><svg aria-hidden="true" width="56" height="56" viewBox="0 0 60 60" style="flex:none;display:block"><circle cx="30" cy="30" r="27" fill="#7A2E63" stroke="#7A2E63" stroke-width="2.5"></circle></svg></div><div style="padding-bottom:0"><div style="font-size:15px;font-weight:700;color:#7A2E63;letter-spacing:.02em">Encontro 4</div><div style="font-family:Fraunces,serif;font-weight:400;font-size:26px;line-height:1.2;margin:4px 0 6px">Encerrar e reprogramar</div><div style="color:#5e4560;font-size:16px;line-height:1.5">Fazemos a reprogramação com o ThetaHealing e você segue bem.</div></div></div>
+</div>
+<div style="background:#f3e6d3;border-radius:12px;padding:22px 26px;margin:34px auto 0;max-width:520px;text-align:left;box-sizing:border-box;font-size:17px;line-height:1.55;color:#5e4560">Cada atendimento é único, então não existe roteiro fixo. Nos intervalos você nunca está sozinha: tem exercícios, conversas no WhatsApp, arte-terapia, escrita e meditação.</div>
+<div style="background:#f7eedd;border-radius:12px;padding:26px 28px;margin:30px auto 0;max-width:720px;text-align:left;box-sizing:border-box">
+<p style="font-family:Fraunces,serif;font-style:italic;font-size:18px;line-height:1.55;color:#2B1533;margin:0 0 12px">"Nay, que impacto essa mentoria! A versão Despertar da Deusa é um mergulho profundo e transformador. Não é só uma leitura, é um processo de cura dedicado que me faz olhar para as sombras com amor e resgatar a minha essência. É onde a transformação real acontece. Sinto que estou sendo guiada, com muito carinho e poder, a me reencontrar comigo mesma. É um caminho de empoderamento que vale a pena investir! Recomendo demais para quem busca essa profundidade."</p>
+<div style="font-size:14px;color:#6f5872;font-weight:700">Cliente, quando a mentoria ainda se chamava Despertar da Deusa</div>
+</div>
+<div style="margin-top:32px">
+<a class="btn" href="https://wa.me/5513997825213?text=Oi%20Nay%C3%B4%2C%20quero%20saber%20mais%20sobre%20a%20Mentoria%20Ra%C3%ADzes." target="_blank" rel="noopener" style="display:inline-block;background:#5B3A73;color:#f7eedd;border:1.5px solid #F4A9CB;text-decoration:none;font-weight:700;padding:15px 30px;border-radius:12px;font-size:17px;min-height:44px;box-sizing:border-box">Quero a Mentoria Raízes</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
 
-        <div class="opcoes" role="tablist" aria-label="Tipos de atendimento">
-          <button class="opcao" role="tab" id="aba-rapida" aria-controls="taro" aria-selected="true" data-aba="rapida">
-            <svg aria-hidden="true" style="color:#c9973a"><use href="#estrela"/></svg>
-            <span class="opcao-titulo">Uma resposta rápida</span>
-            <span class="opcao-sub">Tarô de sim ou não.</span>
-          </button>
-          <button class="opcao" role="tab" id="aba-profunda" aria-controls="leitura-profunda" aria-selected="false" tabindex="-1" data-aba="profunda">
-            <svg aria-hidden="true" style="color:#c9973a"><use href="#estrela"/></svg>
-            <span class="opcao-titulo">Uma leitura profunda</span>
-            <span class="opcao-sub">Consulta completa, no tema que você escolher.</span>
-          </button>
-          <button class="opcao" role="tab" id="aba-magia" aria-controls="energia" aria-selected="false" tabindex="-1" data-aba="magia">
-            <svg aria-hidden="true" style="color:#c9973a"><use href="#estrela"/></svg>
-            <span class="opcao-titulo">Um trabalho energético</span>
-            <span class="opcao-sub">Magia e alinhamento energético, feitos para você.</span>
-          </button>
-          <button class="opcao" role="tab" id="aba-raizes" aria-controls="raizes" aria-selected="false" tabindex="-1" data-aba="raizes">
-            <svg aria-hidden="true" style="color:#c9973a"><use href="#estrela"/></svg>
-            <span class="opcao-titulo">Uma mudança de dentro para fora</span>
-            <span class="opcao-sub">Mentoria Raízes: 4 encontros, com técnicas do ThetaHealing.</span>
-          </button>
-          <button class="opcao" role="tab" id="aba-materiais" aria-controls="materiais" aria-selected="false" tabindex="-1" data-aba="materiais">
-            <svg aria-hidden="true" style="color:#c9973a"><use href="#estrela"/></svg>
-            <span class="opcao-titulo">Começar me conhecendo</span>
-            <span class="opcao-sub">E-book e guia gratuitos, para sentir o meu trabalho.</span>
-          </button>
-        </div>
+<!-- ORÁCULO (só para clientes) -->
+<div id="oraculo" style="padding:0 24px 90px">
+<div style="max-width:1000px;margin:0 auto;background:#5B3A73;color:#f7eedd;border:2px solid #F4A9CB;box-shadow:inset 0 0 0 6px #2B1533,inset 0 0 0 7px rgba(244,169,203,.5);border-radius:12px;padding:56px 36px;text-align:center;position:relative;overflow:hidden">
+<svg aria-hidden="true" viewBox="0 0 24 24" width="40" height="40" style="position:absolute;left:32px;top:28px"><path d="M12 0 L14 10 L24 12 L14 14 L12 24 L10 14 L0 12 L10 10Z" fill="none" stroke="#F4A9CB" stroke-width="1.3" stroke-linejoin="round"></path></svg>
+<svg aria-hidden="true" viewBox="0 0 24 24" width="26" height="26" style="position:absolute;right:48px;bottom:34px"><path d="M12 0 L14 10 L24 12 L14 14 L12 24 L10 14 L0 12 L10 10Z" fill="none" stroke="#F4A9CB" stroke-width="1.3" stroke-linejoin="round"></path></svg>
+<svg aria-hidden="true" viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#F4A9CB" stroke-width="2" stroke-linecap="round" style="display:block;margin:0 auto 12px"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg>
+<div style="font-size:15px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#F4A9CB">Convite para quem já trabalhou comigo</div>
+<h2 style="font-family:Fraunces,serif;font-weight:400;font-size:32px;margin:12px 0 14px">Oráculo da Consciência</h2>
+<p style="font-size:19px;color:#f3e6d3;margin:0 auto 12px;max-width:620px">Meu clube de assinatura de tarô, voltado para o autoconhecimento.</p>
+<p style="font-size:17px;color:#f3e6d3;margin:0 auto 28px;max-width:620px">Tire dúvidas com o tarô durante a semana e descubra o melhor momento para o seu projeto sair do papel.</p>
+<a class="btn" href="https://wa.me/5513997825213?text=Oi%20Nay%C3%B4%2C%20j%C3%A1%20sou%20cliente%20e%20quero%20entrar%20no%20Or%C3%A1culo%20da%20Consci%C3%AAncia." target="_blank" rel="noopener" style="display:inline-block;background:#F4A9CB;color:#2b1533;text-decoration:none;font-weight:700;padding:15px 30px;border-radius:12px;font-size:17px;min-height:44px;box-sizing:border-box">Já sou cliente: quero entrar</a>
+</div>
+</div>
 
-        <!-- Painel: resposta rápida -->
-        <article class="painel" id="taro" role="tabpanel" aria-labelledby="aba-rapida" data-painel="rapida">
-          <div class="painel-topo">
-            <h3>Uma resposta rápida: tarô de sim ou não</h3>
-            <p>Orientação direta para as dúvidas do momento.</p>
-          </div>
-          <div class="moedas" role="group" aria-label="Escolha a moeda">
-            <button type="button" data-moeda="brl" aria-pressed="true">R$ Real</button>
-            <button type="button" data-moeda="eur" aria-pressed="false">€ Euro</button>
-            <button type="button" data-moeda="gbp" aria-pressed="false">£ Libra</button>
-          </div>
-          <div class="caixa estreita">
-            <ul class="precos">
-              <li><span>1 pergunta</span><span class="preco" data-preco="q1">R$ 15</span></li>
-              <li><span>3 perguntas</span><span class="preco" data-preco="q3">R$ 40</span></li>
-              <li><span>5 perguntas</span><span class="preco" data-preco="q5">R$ 65</span></li>
-            </ul>
-            <div class="como">
-              <h4>Como funciona</h4>
-              <ul>
-                <li>Envie nome completo e data de nascimento (e os dados da outra pessoa, se for o caso).</li>
-                <li>Eu confirmo o horário e envio a resposta em foto + áudio, direta e sem troca.</li>
-              </ul>
-            </div>
-            <a class="btn btn-escuro btn-bloco" href="https://wa.me/5513997825213?text=Oi%20Nay%C3%B4%2C%20quero%20fazer%20minhas%20perguntas%20ao%20tar%C3%B4." target="_blank" rel="noopener">Fazer minhas perguntas</a>
-          </div>
-          <details class="regras estreita">
-            <summary>Agendamento e pagamento</summary>
-            <ul>
-              <li>Agendamento mediante o pagamento: ele garante o seu horário, que segue a ordem de agendamento.</li>
-              <li>Precisa de uma leitura em um dia em que eu não atendo, como um fim de semana? Cobro uma taxa de urgência de <span class="preco" data-preco="urg">R$ 40</span>.</li>
-              <li>Pagamento: Pix (Brasil) ou Wise/PayPal (euro e libra). Me chame no WhatsApp para receber as chaves.</li>
-            </ul>
-          </details>
-          <figure class="depo-painel" style="margin-left:auto;margin-right:auto">
-            <img src="assets/img/depoimentos/depoimento-7.webp" width="700" height="328" loading="lazy" decoding="async" alt="Depoimento de cliente: Primeira vez que tive minha consulta e eu amei! Não imaginava que tarô fosse assim, tirou todas as minhas dúvidas, e você foi maravilhosa e atenciosa!">
-          </figure>
-        </article>
+<!-- DEPOIMENTOS -->
+<div id="depoimentos" style="padding:0 24px 90px">
+<div style="max-width:1120px;margin:0 auto">
+<div style="text-align:center;font-size:13px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:#4A1E5E;margin:0 0 12px">Depoimentos</div><h2 style="font-family:Fraunces,serif;font-weight:400;font-size:32px;text-align:center;margin:0 0 30px">Quem já passou por aqui</h2><div aria-hidden="true" style="display:flex;align-items:center;justify-content:center;gap:12px;margin:-14px auto 26px;max-width:260px"><span style="flex:1;height:1px;background:linear-gradient(90deg,rgba(142,44,122,0),#8E2C7A)"></span><svg width="16" height="16" viewBox="0 0 24 24"><path d="M12 0 L14 10 L24 12 L14 14 L12 24 L10 14 L0 12 L10 10Z" fill="none" stroke="#8E2C7A" stroke-width="1.3" stroke-linejoin="round"></path></svg><span style="flex:1;height:1px;background:linear-gradient(90deg,#8E2C7A,rgba(142,44,122,0))"></span></div>
+<div style="text-align:center"><button type="button" id="depo-btn" aria-expanded="false" aria-controls="depo-lista" style="font:700 17px Nunito Sans,sans-serif;min-height:48px;padding:0 28px;border-radius:12px;border:1.5px solid #5B3A73;background:#5B3A73;color:#F7EEDD;cursor:pointer">Ler os depoimentos (7)</button></div>
+<div data-if id="depo-lista" hidden>
+<p style="text-align:center;color:#6f5872;font-size:14px;margin:18px 0 10px">Deslize para o lado para ler os outros.</p>
+<div style="display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 4px 16px;-webkit-overflow-scrolling:touch"><div style="flex:0 0 min(84%,330px);scroll-snap-align:center;background:#f3e6d3;border-radius:12px;padding:12px;box-sizing:border-box;align-self:flex-start"><img src="assets/img/depoimentos/depoimento-1.webp" width="648" height="208" loading="lazy" decoding="async" alt="Depoimento de cliente: Nayaraaa, que leitura foi essa, mulher! Eu amei de verdade, tudo que vc disse bateu. Eu estou amando esse clubinho. Gratidão!" style="display:block;width:100%;height:auto;border-radius:12px"></div><div style="flex:0 0 min(84%,330px);scroll-snap-align:center;background:#e8d5b9;border-radius:12px;padding:12px;box-sizing:border-box;align-self:flex-start"><img src="assets/img/depoimentos/depoimento-2.webp" width="700" height="318" loading="lazy" decoding="async" alt="Depoimento de cliente: Naay, obrigada por esse direcionamento e clareza, literalmente era o que eu precisava nesse meu momento de aflição. Obrigada por essa luz no final do túnel, agora já posso aguardar o destino com mais calma e sabedoria!" style="display:block;width:100%;height:auto;border-radius:12px"></div><div style="flex:0 0 min(84%,330px);scroll-snap-align:center;background:#F9DCEA;border-radius:12px;padding:12px;box-sizing:border-box;align-self:flex-start"><img src="assets/img/depoimentos/depoimento-3.webp" width="623" height="325" loading="lazy" decoding="async" alt="Depoimento de cliente: Oi Nay, só queria agradecer pelas consultas sempre tão certeiras! Fico impressionada com como o que você diz realmente acontece. Sou muito feliz por ter você me guiando nesse caminho. Obrigada por tudo!" style="display:block;width:100%;height:auto;border-radius:12px"></div><div style="flex:0 0 min(84%,330px);scroll-snap-align:center;background:#f3e6d3;border-radius:12px;padding:12px;box-sizing:border-box;align-self:flex-start"><img src="assets/img/depoimentos/depoimento-4.webp" width="700" height="765" loading="lazy" decoding="async" alt="Depoimento de cliente: Amiga, obrigada pela consulta de hoje, cada vez que passo com você eu saio mais leve e com mais certeza de que fiz a melhor escolha em te escolher. Sempre sana todas as minhas dúvidas e sempre certeira em tudo. É muito gratificante ver que você faz seu trabalho por amor." style="display:block;width:100%;height:auto;border-radius:12px"></div><div style="flex:0 0 min(84%,330px);scroll-snap-align:center;background:#e8d5b9;border-radius:12px;padding:12px;box-sizing:border-box;align-self:flex-start"><img src="assets/img/depoimentos/depoimento-5.webp" width="700" height="266" loading="lazy" decoding="async" alt="Depoimento de cliente: Fiz minha primeira leitura com você e nem esperava que fosse bater tanto, mas bateu tudo! Fiquei impressionada, esse ano vou repetir, pode ter certeza." style="display:block;width:100%;height:auto;border-radius:12px"></div><div style="flex:0 0 min(84%,330px);scroll-snap-align:center;background:#F9DCEA;border-radius:12px;padding:12px;box-sizing:border-box;align-self:flex-start"><img src="assets/img/depoimentos/depoimento-6.webp" width="700" height="372" loading="lazy" decoding="async" alt="Depoimento de cliente: Nay, de verdade, tô amando o programa! Estava precisando demais dessa reconexão. Sinto que voltei pro meu centro, com o propósito claro e a alma recarregada. Já recomendei todas as minhas amigas!" style="display:block;width:100%;height:auto;border-radius:12px"></div><div style="flex:0 0 min(84%,330px);scroll-snap-align:center;background:#f3e6d3;border-radius:12px;padding:12px;box-sizing:border-box;align-self:flex-start"><img src="assets/img/depoimentos/depoimento-7.webp" width="700" height="328" loading="lazy" decoding="async" alt="Depoimento de cliente: Primeira vez que tive minha consulta e eu amei! Não imaginava que Tarot fosse assim, tirou todas as minhas dúvidas, e você foi maravilhosa e atenciosa!" style="display:block;width:100%;height:auto;border-radius:12px"></div></div>
+</div>
+</div>
+</div>
 
-        <!-- Painel: leitura profunda -->
-        <article class="painel" id="leitura-profunda" role="tabpanel" aria-labelledby="aba-profunda" data-painel="profunda" hidden>
-          <div class="painel-topo">
-            <h3>Uma leitura profunda: consulta de tarô completa</h3>
-            <p>No tema que você escolher: amor, relacionamentos, vida financeira, o que fizer sentido para você.</p>
-          </div>
-          <div class="moedas" role="group" aria-label="Escolha a moeda">
-            <button type="button" data-moeda="brl" aria-pressed="true">R$ Real</button>
-            <button type="button" data-moeda="eur" aria-pressed="false">€ Euro</button>
-            <button type="button" data-moeda="gbp" aria-pressed="false">£ Libra</button>
-          </div>
-          <div class="planos">
-            <div class="caixa plano plano-destaque">
-              <span class="selo">Mais completa</span>
-              <h4>Consulta de 1 hora por vídeo</h4>
-              <p class="plano-sub">Para quem quer ver as cartas, conversar e perguntar.</p>
-              <p class="plano-preco preco" data-preco="v60">R$ 140</p>
-              <ul class="itens"><li>Acompanha a tiragem ao vivo e escolhe o tema</li></ul>
-              <p class="bonus"><svg aria-hidden="true" style="color:#e2b65a"><use href="#estrela"/></svg><span>Bônus: 1 mês do Oráculo da Consciência, o clubinho da Nayô</span></p>
-              <div class="como"><h4>Como funciona</h4><ul><li>Depois do pagamento, combinamos a data e o horário.</li></ul></div>
-              <a class="btn btn-escuro btn-bloco" href="https://wa.me/5513997825213?text=Oi%20Nay%C3%B4%2C%20quero%20marcar%20minha%20consulta%20de%201%20hora%20por%20v%C3%ADdeo." target="_blank" rel="noopener">Agendar minha consulta</a>
-            </div>
-            <div class="caixa plano">
-              <h4>Consulta de 30 minutos em áudio</h4>
-              <p class="plano-sub">Para ouvir a leitura com calma.</p>
-              <p class="plano-preco preco" data-preco="a30">R$ 80</p>
-              <ul class="itens"><li>Leitura completa em áudio</li><li>Você escolhe o tema</li></ul>
-              <div class="como"><h4>Como funciona</h4><ul><li>Envie nome completo e data de nascimento (e os dados da outra pessoa, se for o caso).</li><li>Combinamos o horário e você recebe a leitura em foto + áudio.</li></ul></div>
-              <a class="btn btn-escuro btn-bloco" href="https://wa.me/5513997825213?text=Oi%20Nay%C3%B4%2C%20quero%20marcar%20minha%20consulta%20de%2030%20minutos." target="_blank" rel="noopener">Quero minha leitura</a>
-            </div>
-          </div>
-          <details class="regras estreita">
-            <summary>Agendamento e pagamento</summary>
-            <ul>
-              <li>Agendamento mediante o pagamento: ele garante o seu horário, que segue a ordem de agendamento.</li>
-              <li>Precisa de uma leitura em um dia em que eu não atendo, como um fim de semana? Cobro uma taxa de urgência de <span class="preco" data-preco="urg">R$ 40</span>.</li>
-              <li>Pagamento: Pix (Brasil) ou Wise/PayPal (euro e libra). Me chame no WhatsApp para receber as chaves.</li>
-            </ul>
-          </details>
-          <figure class="depo-painel" style="margin-left:auto;margin-right:auto">
-            <img src="assets/img/depoimentos/depoimento-5.webp" width="700" height="266" loading="lazy" decoding="async" alt="Depoimento de cliente: Fiz minha primeira leitura com você e nem esperava que fosse bater tanto, mas bateu tudo! Fiquei impressionada, esse ano vou repetir, pode ter certeza.">
-          </figure>
-        </article>
+<!-- SOBRE (fecha o site) -->
+<div id="sobre" style="background:rgba(255,255,255,.45);padding:80px 24px">
+<div style="max-width:1000px;margin:0 auto;display:flex;flex-wrap:wrap;gap:44px;align-items:center">
+<img src="assets/img/nayara-oliveira-tarologa.webp" width="800" height="800" loading="lazy" decoding="async" alt="Nayara Oliveira sorrindo, sentada no sofá com uma xícara" style="flex:1 1 300px;max-width:400px;width:100%;aspect-ratio:4 / 5;object-fit:cover;object-position:52% 30%;border-radius:200px 200px 28px 28px;display:block;box-sizing:border-box;height:auto">
+<div style="flex:1.3 1 340px">
+<h2 style="font-family:Fraunces,serif;font-weight:400;font-size:32px;margin:0 0 6px">Prazer, eu sou a Nayara Oliveira.</h2>
+<div style="font-family:Fraunces,serif;font-style:italic;font-size:20px;color:#4A1E5E;margin-bottom:16px">Mas pode me chamar de Nayô.</div>
+<p style="font-size:18px;color:#5e4560;margin:0 0 22px">Sou magista, feiticeira e taróloga há 5 anos, com especialização em ThetaHealing (DNA Básico). Meu trabalho é te trazer clareza, direcionamento, autocuidado e valorização de quem você é, e te conectar com a Fonte Criadora.</p>
+<div style="display:flex;flex-direction:column;gap:12px;font-size:17px;margin-bottom:24px">
+<div style="display:flex;gap:12px;align-items:center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" style="flex:none"><path d="M12 0 L14 10 L24 12 L14 14 L12 24 L10 14 L0 12 L10 10Z" fill="none" stroke="#8E2C7A" stroke-width="1.3" stroke-linejoin="round"></path></svg><span><b>5 anos</b> atendendo com tarô</span></div>
+<div style="display:flex;gap:12px;align-items:center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" style="flex:none"><path d="M12 0 L14 10 L24 12 L14 14 L12 24 L10 14 L0 12 L10 10Z" fill="none" stroke="#8E2C7A" stroke-width="1.3" stroke-linejoin="round"></path></svg><span><b>Mais de 800 atendimentos</b> pelo mundo, quase todos por indicação</span></div>
+<div style="display:flex;gap:12px;align-items:center"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" style="flex:none"><path d="M12 0 L14 10 L24 12 L14 14 L12 24 L10 14 L0 12 L10 10Z" fill="none" stroke="#8E2C7A" stroke-width="1.3" stroke-linejoin="round"></path></svg><span>Métodos de tiragem e mentorias <b>próprios</b></span></div>
+</div>
+<p style="font-family:Fraunces,serif;font-style:italic;font-size:19px;color:#2B1533;margin:0">Cinco anos de caminhada, construída de pessoa para pessoa.</p>
+</div>
+</div>
+</div>
 
-        <!-- Painel: trabalhos energéticos -->
-        <article class="painel" id="energia" role="tabpanel" aria-labelledby="aba-magia" data-painel="magia" hidden>
-          <div class="painel-topo">
-            <h3>Trabalhos energéticos</h3>
-            <p>Magia e alinhamento energético, feitos para você.</p>
-          </div>
-          <div class="subabas" role="tablist" aria-label="Tipos de trabalho energético">
-            <button type="button" role="tab" id="sub-ali" aria-controls="alinhamento" aria-selected="true" data-sub="ali">Alinhamento energético</button>
-            <button type="button" role="tab" id="sub-mag" aria-controls="magia" aria-selected="false" tabindex="-1" data-sub="mag">Magia</button>
-          </div>
+<!-- CONTATO -->
+<div id="contato" style="padding:90px 24px 60px;text-align:center;position:relative">
+<div style="max-width:720px;margin:0 auto">
+<div style="display:flex;justify-content:center;align-items:center;padding:6px 0 2px;min-height:150px">
 
-          <div class="caixa estreita" id="alinhamento" role="tabpanel" aria-labelledby="sub-ali" data-subpainel="ali">
-            <h4 class="sub-titulo" style="margin-top:0">Alinhamento energético</h4>
-            <p class="texto-2" style="margin-top:6px">Para quando você sente que algo está fora do lugar: desmotivação, cansaço ou medo há semanas.</p>
-            <p class="plano-preco preco" data-preco="ali">R$ 110</p>
-            <div class="como">
-              <h4>Como funciona</h4>
-              <ul>
-                <li>Eu meço a sua frequência com o pêndulo e os gráficos energéticos.</li>
-                <li>Confiro o alinhamento dos seus chakras.</li>
-                <li>Faço limpeza, corte energético e reprogramação com os comandos do ThetaHealing.</li>
-              </ul>
-            </div>
-            <p class="texto-2" style="margin-top:14px">Rápido e sem precisar estar presente: você recebe foto + áudio com a reprogramação do dia. Pode vir com um bônus, como chá, suco ou meditação.</p>
-            <a class="btn btn-escuro btn-bloco" href="https://wa.me/5513997825213?text=Oi%20Nay%C3%B4%2C%20quero%20marcar%20meu%20alinhamento%20energ%C3%A9tico." target="_blank" rel="noopener">Quero meu alinhamento energético</a>
-          </div>
+<button type="button" data-carta="0" aria-label="Virar a carta 1" style="background:transparent;border:0;padding:0;cursor:pointer;flex:none;margin-left:0;transform:rotate(-9deg) translateY(0);transition:transform .3s;filter:drop-shadow(0 8px 14px rgba(43,21,51,.22));z-index:1">
+<span data-if data-face="aberta" hidden><div style="width:84px;height:133px;box-sizing:border-box;border-radius:8px;background:#FAF4EA;border:1px solid #8E2C7A;padding:7px;display:flex"><div style="flex:1;border:.8px solid #8E2C7A;border-radius:3px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;padding:5px;text-align:center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><path d="M12 0 L14 10 L24 12 L14 14 L12 24 L10 14 L0 12 L10 10Z" fill="none" stroke="#8E2C7A" stroke-width="1.3" stroke-linejoin="round"></path></svg><div style="font-family:Fraunces,serif;font-size:14px;line-height:1.2;color:#2B1533"><span data-carta-nome></span></div></div></div></span>
+<span data-if data-face="fechada"><svg aria-hidden="true" viewBox="0 0 120 190" width="84" height="133" style="display:block"><rect x="2" y="2" width="116" height="186" rx="10" fill="#FAF4EA"></rect><rect x="7" y="7" width="106" height="176" rx="6" fill="#4A1E5E"></rect><rect x="13" y="13" width="94" height="164" rx="3" fill="none" stroke="#F4A9CB" stroke-width=".7"></rect><g fill="none" stroke="#F4A9CB" stroke-width="1" stroke-linecap="round"><path d="M14 95 Q60 50 106 95 Q60 140 14 95Z"></path><path d="M26 95 Q60 66 94 95" stroke-width=".7"></path><circle cx="60" cy="95" r="17"></circle><circle cx="60" cy="95" r="11" stroke-width=".7"></circle><path d="M19.3 71.5 L11.5 67.0"></path><path d="M33.0 56.5 L27.9 49.1"></path><path d="M51.8 48.7 L50.3 39.9"></path><path d="M68.2 48.7 L69.7 39.9"></path><path d="M87.0 56.5 L92.1 49.1"></path><path d="M100.7 71.5 L108.5 67.0"></path><path d="M100.7 118.5 L108.5 123.0"></path><path d="M87.0 133.5 L92.1 140.9"></path><path d="M68.2 141.3 L69.7 150.1"></path><path d="M51.8 141.3 L50.3 150.1"></path><path d="M33.0 133.5 L27.9 140.9"></path><path d="M19.3 118.5 L11.5 123.0"></path><path d="M52 36 A8 8 0 1 0 60 48 A6 6 0 0 1 52 36Z" stroke-width=".9"></path><path d="M60 154 L61.6 158.4 L66 160 L61.6 161.6 L60 166 L58.4 161.6 L54 160 L58.4 158.4Z" stroke-width=".8"></path></g><circle cx="60" cy="95" r="6" fill="#F4A9CB"></circle><circle cx="63" cy="92" r="1.6" fill="#4A1E5E"></circle></svg></span>
+</button>
 
-          <div id="magia" role="tabpanel" aria-labelledby="sub-mag" data-subpainel="mag" hidden>
-            <p class="texto-2" style="text-align:center">Eu trabalho com magia há bastante tempo. Cada trabalho é feito para você.</p>
-            <h4 class="sub-titulo">O que você precisa saber antes de fechar uma magia comigo</h4>
-            <div class="regras-magia">
-              <div class="regra"><h4>Livre-arbítrio é sagrado</h4><p>Eu não interfiro na vontade de ninguém.</p></div>
-              <div class="regra"><h4>Magias autorais</h4><p>Trabalho com magias e feitiços autorais, e nenhum é igual ao outro.</p></div>
-              <div class="regra regra-nao">
-                <h4>Trabalhos que eu e a minha egrégora não fazemos</h4>
-                <p>Chore aos meus pés, amarração, virada de cabeça e qualquer magia que interfira no livre-arbítrio de outra pessoa.</p>
-                <p>Interferir na vontade de alguém por ego, porque você não foi correspondida ou levou um fora, traz consequências, e elas costumam voltar para quem fez.</p>
-                <p>Se você faz ou já pensou em fazer esse tipo de magia, pense duas vezes.</p>
-              </div>
-            </div>
-            <h4 class="sub-titulo">Trabalhos que eu faço</h4>
-            <div class="trabalhos">
-              <div class="trabalho"><h4>Magia dos enamorados</h4><p>Para quem já tem um relacionamento, mas briga demais e precisa de harmonia.</p></div>
-              <div class="trabalho"><h4>Autoadoçamento com Afrodite</h4><p>Para quem pensa sempre no outro e acaba esquecendo um pouco de si.</p></div>
-              <div class="trabalho"><h4>Corte de laço</h4><p>Para quem quer cortar e desfazer um laço ou corte energético.</p></div>
-            </div>
-            <p class="texto-2">Sempre trabalhando corpo, mente e espírito, porque quando essas três coisas não estão alinhadas, tudo padece.</p>
-            <p class="texto-2">Toda magia é feita com consciência, então você também faz a sua parte para que tudo corra bem.</p>
-            <div class="cta-linha">
-              <a class="btn btn-escuro" href="https://wa.me/5513997825213?text=Oi%20Nay%C3%B4%2C%20quero%20saber%20mais%20informa%C3%A7%C3%B5es%20sobre%20a%20magia." target="_blank" rel="noopener">Quero uma magia</a>
-              <span>Valor sob consulta</span>
-            </div>
-          </div>
-        </article>
+<button type="button" data-carta="1" aria-label="Virar a carta 2" style="background:transparent;border:0;padding:0;cursor:pointer;flex:none;margin-left:-24px;transform:rotate(0deg) translateY(0);transition:transform .3s;filter:drop-shadow(0 8px 14px rgba(43,21,51,.22));z-index:2">
+<span data-if data-face="aberta" hidden><div style="width:84px;height:133px;box-sizing:border-box;border-radius:8px;background:#FAF4EA;border:1px solid #8E2C7A;padding:7px;display:flex"><div style="flex:1;border:.8px solid #8E2C7A;border-radius:3px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;padding:5px;text-align:center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><path d="M12 0 L14 10 L24 12 L14 14 L12 24 L10 14 L0 12 L10 10Z" fill="none" stroke="#8E2C7A" stroke-width="1.3" stroke-linejoin="round"></path></svg><div style="font-family:Fraunces,serif;font-size:14px;line-height:1.2;color:#2B1533"><span data-carta-nome></span></div></div></div></span>
+<span data-if data-face="fechada"><svg aria-hidden="true" viewBox="0 0 120 190" width="84" height="133" style="display:block"><rect x="2" y="2" width="116" height="186" rx="10" fill="#FAF4EA"></rect><rect x="7" y="7" width="106" height="176" rx="6" fill="#4A1E5E"></rect><rect x="13" y="13" width="94" height="164" rx="3" fill="none" stroke="#F4A9CB" stroke-width=".7"></rect><g fill="none" stroke="#F4A9CB" stroke-width="1" stroke-linecap="round"><path d="M14 95 Q60 50 106 95 Q60 140 14 95Z"></path><path d="M26 95 Q60 66 94 95" stroke-width=".7"></path><circle cx="60" cy="95" r="17"></circle><circle cx="60" cy="95" r="11" stroke-width=".7"></circle><path d="M19.3 71.5 L11.5 67.0"></path><path d="M33.0 56.5 L27.9 49.1"></path><path d="M51.8 48.7 L50.3 39.9"></path><path d="M68.2 48.7 L69.7 39.9"></path><path d="M87.0 56.5 L92.1 49.1"></path><path d="M100.7 71.5 L108.5 67.0"></path><path d="M100.7 118.5 L108.5 123.0"></path><path d="M87.0 133.5 L92.1 140.9"></path><path d="M68.2 141.3 L69.7 150.1"></path><path d="M51.8 141.3 L50.3 150.1"></path><path d="M33.0 133.5 L27.9 140.9"></path><path d="M19.3 118.5 L11.5 123.0"></path><path d="M52 36 A8 8 0 1 0 60 48 A6 6 0 0 1 52 36Z" stroke-width=".9"></path><path d="M60 154 L61.6 158.4 L66 160 L61.6 161.6 L60 166 L58.4 161.6 L54 160 L58.4 158.4Z" stroke-width=".8"></path></g><circle cx="60" cy="95" r="6" fill="#F4A9CB"></circle><circle cx="63" cy="92" r="1.6" fill="#4A1E5E"></circle></svg></span>
+</button>
 
-        <!-- Painel: Mentoria Raízes -->
-        <article class="painel" id="raizes" role="tabpanel" aria-labelledby="aba-raizes" data-painel="raizes" hidden>
-          <div class="estreita">
-            <div class="painel-topo">
-              <h3>Mentoria Raízes</h3>
-              <p>Uma mentoria autoral que mistura tarô e as técnicas do ThetaHealing, para fortalecer a sua essência, a sua raiz, quem você é e os seus ancestrais.</p>
-            </div>
-            <p class="texto-2">Ela nasceu como Despertar da Deusa, só para mulheres. Com o tempo, mais pessoas se interessaram, e hoje ela é a Mentoria Raízes.</p>
-            <h4 class="sub-titulo">4 encontros, com 15 dias de intervalo</h4>
-            <ol class="encontros">
-              <li><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="#fbf6ee" stroke="#c9973a" stroke-width="1.6"/></svg><div><small>Encontro 1</small><h4>Olhar para o que mudar</h4><p>Vemos o que você quer transformar.</p></div></li>
-              <li><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="#fbf6ee"/><path d="M22 2A20 20 0 0 0 22 42A0.01 20 0 0 0 22 2Z" fill="#c9973a"/><circle cx="22" cy="22" r="20" fill="none" stroke="#c9973a" stroke-width="1.6"/></svg><div><small>Encontro 2</small><h4>Alinhar e praticar</h4><p>Você conta como foram os 15 dias e colocamos tudo em prática.</p></div></li>
-              <li><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="#fbf6ee"/><path d="M22 2A20 20 0 0 0 22 42A13.7 20 0 0 0 22 2Z" fill="#c9973a"/><circle cx="22" cy="22" r="20" fill="none" stroke="#c9973a" stroke-width="1.6"/></svg><div><small>Encontro 3</small><h4>Abraçar as sombras</h4><p>Olhamos com carinho para o que te trava, sem esconder a dor debaixo do tapete.</p></div></li>
-              <li><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="#c9973a" stroke="#c9973a" stroke-width="1.6"/></svg><div><small>Encontro 4</small><h4>Encerrar e reprogramar</h4><p>Fazemos a reprogramação com o ThetaHealing e você segue bem.</p></div></li>
-            </ol>
-            <p class="nota">Cada atendimento é único, então não existe roteiro fixo. Nos intervalos você nunca está sozinha: tem exercícios, conversas no WhatsApp, arte-terapia, escrita e meditação.</p>
-            <figure class="citacao">
-              <p>“Nay, que impacto essa mentoria! A versão Despertar da Deusa é um mergulho profundo e transformador. Não é só uma leitura, é um processo de cura dedicado que me faz olhar para as sombras com amor e resgatar a minha essência. É onde a transformação real acontece. Sinto que estou sendo guiada, com muito carinho e poder, a me reencontrar comigo mesma. É um caminho de empoderamento que vale a pena investir! Recomendo demais para quem busca essa profundidade.”</p>
-              <figcaption>Cliente, quando a mentoria ainda se chamava Despertar da Deusa</figcaption>
-            </figure>
-            <div class="cta-linha" style="justify-content:center">
-              <a class="btn btn-escuro" href="https://wa.me/5513997825213?text=Oi%20Nay%C3%B4%2C%20quero%20saber%20mais%20sobre%20a%20Mentoria%20Ra%C3%ADzes." target="_blank" rel="noopener">Quero a Mentoria Raízes</a>
-            </div>
-          </div>
-        </article>
+<button type="button" data-carta="2" aria-label="Virar a carta 3" style="background:transparent;border:0;padding:0;cursor:pointer;flex:none;margin-left:-24px;transform:rotate(9deg) translateY(0);transition:transform .3s;filter:drop-shadow(0 8px 14px rgba(43,21,51,.22));z-index:1">
+<span data-if data-face="aberta" hidden><div style="width:84px;height:133px;box-sizing:border-box;border-radius:8px;background:#FAF4EA;border:1px solid #8E2C7A;padding:7px;display:flex"><div style="flex:1;border:.8px solid #8E2C7A;border-radius:3px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;padding:5px;text-align:center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><path d="M12 0 L14 10 L24 12 L14 14 L12 24 L10 14 L0 12 L10 10Z" fill="none" stroke="#8E2C7A" stroke-width="1.3" stroke-linejoin="round"></path></svg><div style="font-family:Fraunces,serif;font-size:14px;line-height:1.2;color:#2B1533"><span data-carta-nome></span></div></div></div></span>
+<span data-if data-face="fechada"><svg aria-hidden="true" viewBox="0 0 120 190" width="84" height="133" style="display:block"><rect x="2" y="2" width="116" height="186" rx="10" fill="#FAF4EA"></rect><rect x="7" y="7" width="106" height="176" rx="6" fill="#4A1E5E"></rect><rect x="13" y="13" width="94" height="164" rx="3" fill="none" stroke="#F4A9CB" stroke-width=".7"></rect><g fill="none" stroke="#F4A9CB" stroke-width="1" stroke-linecap="round"><path d="M14 95 Q60 50 106 95 Q60 140 14 95Z"></path><path d="M26 95 Q60 66 94 95" stroke-width=".7"></path><circle cx="60" cy="95" r="17"></circle><circle cx="60" cy="95" r="11" stroke-width=".7"></circle><path d="M19.3 71.5 L11.5 67.0"></path><path d="M33.0 56.5 L27.9 49.1"></path><path d="M51.8 48.7 L50.3 39.9"></path><path d="M68.2 48.7 L69.7 39.9"></path><path d="M87.0 56.5 L92.1 49.1"></path><path d="M100.7 71.5 L108.5 67.0"></path><path d="M100.7 118.5 L108.5 123.0"></path><path d="M87.0 133.5 L92.1 140.9"></path><path d="M68.2 141.3 L69.7 150.1"></path><path d="M51.8 141.3 L50.3 150.1"></path><path d="M33.0 133.5 L27.9 140.9"></path><path d="M19.3 118.5 L11.5 123.0"></path><path d="M52 36 A8 8 0 1 0 60 48 A6 6 0 0 1 52 36Z" stroke-width=".9"></path><path d="M60 154 L61.6 158.4 L66 160 L61.6 161.6 L60 166 L58.4 161.6 L54 160 L58.4 158.4Z" stroke-width=".8"></path></g><circle cx="60" cy="95" r="6" fill="#F4A9CB"></circle><circle cx="63" cy="92" r="1.6" fill="#4A1E5E"></circle></svg></span>
+</button>
 
-        <!-- Painel: materiais gratuitos -->
-        <article class="painel" id="materiais" role="tabpanel" aria-labelledby="aba-materiais" data-painel="materiais" hidden>
-          <div class="painel-topo">
-            <h3>Comece conhecendo o meu trabalho</h3>
-            <p>Materiais autorais e gratuitos para você sentir o meu trabalho antes de escolher um atendimento.</p>
-          </div>
-          <div class="materiais estreita" style="max-width:760px">
-            <div class="material">
-              <div class="capa-ebook" role="img" aria-label="Capa do e-book sobre salto quântico">
-                <svg aria-hidden="true" style="color:#e2b65a"><use href="#estrela"/></svg>
-                <strong>Como entender a sua energia quando você dá um salto quântico</strong>
-                <span>E-book · Oráculo da Nayô</span>
-              </div>
-              <h4>E-book: Como entender a sua energia quando você dá um salto quântico</h4>
-              <a class="btn btn-escuro btn-bloco" href="https://wa.me/5513997825213?text=Oi%20Nay%C3%B4%2C%20quero%20o%20e-book%20gratuito%20sobre%20salto%20qu%C3%A2ntico." target="_blank" rel="noopener">Quero o e-book</a>
-            </div>
-            <div class="material">
-              <img src="assets/img/guia-valide-sua-vida-dos-sonhos.webp" width="600" height="600" loading="lazy" decoding="async" alt="Capa do guia Valide sua vida dos sonhos, por Nayara Oliveira">
-              <h4>Guia: Valide sua vida dos sonhos</h4>
-              <p>O guia prático para se aplaudir e cocriar a realidade que você já está vivendo.</p>
-              <a class="btn btn-escuro btn-bloco" href="https://wa.me/5513997825213?text=Oi%20Nay%C3%B4%2C%20quero%20o%20guia%20Valide%20sua%20vida%20dos%20sonhos." target="_blank" rel="noopener">Quero o guia</a>
-            </div>
-          </div>
-        </article>
-      </div>
-    </section>
+</div>
+<p style="font-size:15px;color:#5e4560;margin:10px 0 0">Toque em uma carta e descubra a sua carta do dia.</p>
+<div data-if id="carta-leitura" aria-live="polite" hidden>
+<div style="background:#f3e6d3;border-radius:12px;padding:20px 24px;margin:18px auto 0;max-width:480px;box-sizing:border-box">
+<div style="font-family:Fraunces,serif;font-size:21px;margin:0 0 6px"><span id="carta-nome"></span></div>
+<p style="font-size:16px;line-height:1.5;color:#5e4560;margin:0 0 10px"><span id="carta-texto"></span></p>
+<p style="font-size:13px;color:#6f5872;margin:0 0 14px">Uma mensagem simbólica, só para inspirar o seu dia.</p>
+<button type="button" id="embaralhar" style="font:700 16px Nunito Sans,sans-serif;min-height:44px;padding:0 22px;border-radius:12px;border:0;background:#5B3A73;color:#f7eedd;cursor:pointer">Embaralhar de novo</button>
+</div>
+</div>
+<div aria-hidden="true" style="height:1px;max-width:120px;margin:34px auto 30px;background:linear-gradient(90deg,rgba(142,44,122,0),#8E2C7A,rgba(142,44,122,0))"></div>
 
-    <!-- ===== Oráculo da Consciência ===== -->
-    <section class="secao" id="oraculo" aria-labelledby="titulo-clube" style="padding-top:0">
-      <div class="container" style="max-width:1000px">
-        <div class="clube revelar">
-          <svg class="deco deco-1" aria-hidden="true" style="color:#c9973a"><use href="#estrela"/></svg>
-          <svg class="deco deco-2" aria-hidden="true" style="color:#a7b59a"><use href="#estrela"/></svg>
-          <svg class="cadeado" viewBox="0 0 24 24" fill="none" stroke="#e2b65a" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
-          <p class="rotulo">Convite para quem já trabalhou comigo</p>
-          <h2 id="titulo-clube">Oráculo da Consciência</h2>
-          <p>Meu clube de assinatura de tarô, voltado para o autoconhecimento.</p>
-          <p>Tire dúvidas com o tarô durante a semana e descubra o melhor momento para o seu projeto sair do papel.</p>
-          <a class="btn btn-ouro" href="https://wa.me/5513997825213?text=Oi%20Nay%C3%B4%2C%20j%C3%A1%20sou%20cliente%20e%20quero%20entrar%20no%20Or%C3%A1culo%20da%20Consci%C3%AAncia." target="_blank" rel="noopener">Já sou cliente: quero entrar</a>
-        </div>
-      </div>
-    </section>
+<h2 style="font-family:Fraunces,serif;font-weight:400;font-size:32px;margin:0 0 18px;line-height:1.7"><span style="font-family:Fraunces,serif;font-style:italic;font-weight:500;font-size:1.08em;color:#4A1E5E">Vamos conversar?</span></h2>
+<p style="font-size:19px;color:#5e4560;margin:0 0 28px">Me chame e eu te ajudo a escolher o melhor atendimento para o seu momento.</p>
+<div style="display:flex;flex-wrap:wrap;gap:14px;justify-content:center">
+<a class="btn" href="https://wa.me/5513997825213?text=Oi%20Nay%C3%B4%2C%20vim%20pelo%20site%20e%20quero%20ajuda%20para%20escolher%20meu%20atendimento." target="_blank" rel="noopener" style="background:#5B3A73;color:#f7eedd;border:1.5px solid #F4A9CB;text-decoration:none;font-weight:700;padding:15px 30px;border-radius:12px;font-size:17px;min-height:44px;box-sizing:border-box">Chamar no WhatsApp</a>
+<a class="btn" href="https://www.instagram.com/oraculodanayo/" target="_blank" rel="noopener" style="background:#DB86A6;color:#2b1533;text-decoration:none;font-weight:700;padding:15px 30px;border-radius:12px;font-size:17px;min-height:44px;box-sizing:border-box">@oraculodanayo</a>
+</div>
+</div>
+</div>
+</main>
+<footer style="text-align:center;padding:0 24px 40px;font-size:14px;color:#6f5872">© Nayara Oliveira · Oráculo da Nayô · <a href="https://www.instagram.com/oraculodanayo/" target="_blank" rel="noopener" style="color:inherit">@oraculodanayo</a></footer>
+<div id="whats" style="position:sticky;bottom:20px;height:0;display:flex;justify-content:flex-end;padding-right:20px;z-index:10"><a href="https://wa.me/5513997825213?text=Oi%20Nay%C3%B4%2C%20vim%20pelo%20site%20e%20quero%20ajuda%20para%20escolher%20meu%20atendimento." target="_blank" rel="noopener" aria-label="Chamar no WhatsApp" style="margin-top:-60px;width:56px;height:56px;border-radius:50%;background:#5B3A73;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 20px rgba(43,21,51,.35)"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#f7eedd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"></path></svg></a></div>
 
-    <!-- ===== Depoimentos ===== -->
-    <section class="secao" id="depoimentos" aria-labelledby="titulo-depo" style="padding-top:0">
-      <div class="container">
-        <p class="rotulo">Depoimentos</p>
-        <h2 class="titulo-secao" id="titulo-depo">Quem já passou por aqui</h2>
-        <div class="divisor" aria-hidden="true"><span></span><svg class="estrela" style="color:#c9973a"><use href="#estrela"/></svg><span></span></div>
-        <div class="mural">
-          <figure class="revelar"><img src="assets/img/depoimentos/depoimento-1.webp" width="648" height="208" loading="lazy" decoding="async" alt="Depoimento de cliente: Nayaraaa, que leitura foi essa, mulher! Eu amei de verdade, tudo que você disse bateu. Eu estou amando esse clubinho. Gratidão!"></figure>
-          <figure class="revelar"><img src="assets/img/depoimentos/depoimento-2.webp" width="700" height="318" loading="lazy" decoding="async" alt="Depoimento de cliente: Naay, obrigada por esse direcionamento e clareza, literalmente era o que eu precisava nesse meu momento de aflição. Obrigada por essa luz no final do túnel, agora já posso aguardar o destino com mais calma e sabedoria!"></figure>
-          <figure class="revelar"><img src="assets/img/depoimentos/depoimento-3.webp" width="623" height="325" loading="lazy" decoding="async" alt="Depoimento de cliente: Oi Nay, só queria agradecer pelas consultas sempre tão certeiras! Fico impressionada com como o que você diz realmente acontece. Sou muito feliz por ter você me guiando nesse caminho. Obrigada por tudo!"></figure>
-          <figure class="revelar"><img src="assets/img/depoimentos/depoimento-4.webp" width="700" height="765" loading="lazy" decoding="async" alt="Depoimento de cliente: Amiga, obrigada pela consulta de hoje, cada vez que passo com você eu saio mais leve e com mais certeza de que fiz a melhor escolha em te escolher. Sempre sana todas as minhas dúvidas e sempre certeira em tudo. É muito gratificante ver que você faz seu trabalho por amor."></figure>
-          <figure class="revelar"><img src="assets/img/depoimentos/depoimento-5.webp" width="700" height="266" loading="lazy" decoding="async" alt="Depoimento de cliente: Fiz minha primeira leitura com você e nem esperava que fosse bater tanto, mas bateu tudo! Fiquei impressionada, esse ano vou repetir, pode ter certeza."></figure>
-          <figure class="revelar"><img src="assets/img/depoimentos/depoimento-6.webp" width="700" height="372" loading="lazy" decoding="async" alt="Depoimento de cliente: Nay, de verdade, tô amando o programa! Estava precisando demais dessa reconexão. Sinto que voltei pro meu centro, com o propósito claro e a alma recarregada. Já recomendei todas as minhas amigas!"></figure>
-          <figure class="revelar"><img src="assets/img/depoimentos/depoimento-7.webp" width="700" height="328" loading="lazy" decoding="async" alt="Depoimento de cliente: Primeira vez que tive minha consulta e eu amei! Não imaginava que tarô fosse assim, tirou todas as minhas dúvidas, e você foi maravilhosa e atenciosa!"></figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== Sobre ===== -->
-    <section class="secao sobre" id="sobre" aria-labelledby="titulo-sobre">
-      <div class="container sobre-grade" style="max-width:1000px">
-        <img class="sobre-foto revelar" src="assets/img/nayara-oliveira-tarologa.webp" width="800" height="800" loading="lazy" decoding="async" alt="Nayara Oliveira, a Nayô, taróloga do Oráculo da Nayô, sorrindo no sofá com uma xícara">
-        <div class="revelar">
-          <h2 id="titulo-sobre">Prazer, eu sou a Nayara Oliveira.</h2>
-          <p class="apelido">Mas pode me chamar de Nayô.</p>
-          <p class="bio">Sou magista, feiticeira e taróloga há 5 anos, com especialização em ThetaHealing (DNA Básico). Meu trabalho é te trazer clareza, direcionamento, autocuidado e valorização de quem você é, e te conectar com a Fonte Criadora.</p>
-          <ul class="marcos">
-            <li><svg aria-hidden="true" style="color:#c9973a"><use href="#estrela"/></svg><span><b>5 anos</b> atendendo com tarô</span></li>
-            <li><svg aria-hidden="true" style="color:#c9973a"><use href="#estrela"/></svg><span><b>Mais de 800 atendimentos</b> pelo mundo, quase todos por indicação</span></li>
-            <li><svg aria-hidden="true" style="color:#c9973a"><use href="#estrela"/></svg><span>Métodos de tiragem e mentorias <b>próprios</b></span></li>
-          </ul>
-          <p class="fecho">Cinco anos de caminhada, construída de pessoa para pessoa.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== Perguntas frequentes ===== -->
-    <section class="secao" id="perguntas" aria-labelledby="titulo-faq">
-      <div class="container">
-        <p class="rotulo">Dúvidas</p>
-        <h2 class="titulo-secao" id="titulo-faq">Perguntas frequentes sobre o tarô online</h2>
-        <div class="divisor" aria-hidden="true"><span></span><svg class="estrela" style="color:#c9973a"><use href="#estrela"/></svg><span></span></div>
-        <div class="faq">
-          <details><summary>Como funciona a consulta de tarô online?</summary><p>Tudo acontece pelo WhatsApp. Você envia nome completo e data de nascimento, e os dados da outra pessoa, se for o caso. Na consulta de 1 hora por vídeo você acompanha a tiragem ao vivo e pode perguntar; nas perguntas de sim ou não e na consulta de 30 minutos você recebe a leitura em foto e áudio.</p></details>
-          <details><summary>Como faço o agendamento e o pagamento?</summary><p>O agendamento é feito mediante o pagamento, que garante o seu horário na ordem de agendamento. O pagamento é por Pix no Brasil ou por Wise e PayPal em euro e libra.</p></details>
-          <details><summary>Você atende quem mora fora do Brasil?</summary><p>Sim. São mais de 800 atendimentos pelo mundo, e os valores também estão em euro e libra.</p></details>
-          <details><summary>Dá para fazer uma leitura no fim de semana?</summary><p>Sim, em dias em que não há atendimento regular, como fins de semana, é cobrada uma taxa de urgência de R$ 40 (€ 9,00 ou £ 7,50).</p></details>
-          <details><summary>Quais trabalhos de magia você não faz?</summary><p>Chore aos meus pés, amarração, virada de cabeça e qualquer magia que interfira no livre-arbítrio de outra pessoa.</p></details>
-          <details><summary>O que é a Mentoria Raízes?</summary><p>Uma mentoria autoral que mistura tarô e as técnicas do ThetaHealing, em 4 encontros com 15 dias de intervalo, para fortalecer a sua essência, a sua raiz e a conexão com os seus ancestrais.</p></details>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===== Contato e carta do dia ===== -->
-    <section class="secao contato" id="contato" aria-labelledby="titulo-contato" style="padding-top:0">
-      <div class="container" style="max-width:720px">
-        <h2 class="sr-only">Carta do dia</h2>
-        <div class="baralho" id="baralho" role="group" aria-label="Carta do dia: escolha uma das três cartas">
-          <button class="carta" type="button" aria-label="Virar a primeira carta"><span class="face verso"><img src="assets/img/cartas/verso.webp" width="480" height="816" alt="" loading="lazy"></span><span class="face frente"><img alt="" width="480" height="816"></span></button>
-          <button class="carta" type="button" aria-label="Virar a segunda carta"><span class="face verso"><img src="assets/img/cartas/verso.webp" width="480" height="816" alt="" loading="lazy"></span><span class="face frente"><img alt="" width="480" height="816"></span></button>
-          <button class="carta" type="button" aria-label="Virar a terceira carta"><span class="face verso"><img src="assets/img/cartas/verso.webp" width="480" height="816" alt="" loading="lazy"></span><span class="face frente"><img alt="" width="480" height="816"></span></button>
-        </div>
-        <p class="dica" id="dica">Toque em uma carta e descubra a sua carta do dia.</p>
-        <div class="leitura" id="leitura" aria-live="polite" hidden>
-          <h3 id="leitura-nome"></h3>
-          <p id="leitura-texto"></p>
-          <small>Uma mensagem simbólica, só para inspirar o seu dia.</small>
-          <button type="button" id="embaralhar">Embaralhar de novo</button>
-        </div>
-
-        <div class="divisor" aria-hidden="true"><span></span><svg class="estrela" style="color:#c9973a"><use href="#estrela"/></svg><span></span></div>
-        <h2 id="titulo-contato">Vamos conversar?</h2>
-        <p class="chamada">Me chame e eu te ajudo a escolher o melhor atendimento para o seu momento.</p>
-        <div class="contato-acoes">
-          <a class="btn btn-escuro" href="https://wa.me/5513997825213?text=Oi%20Nay%C3%B4%2C%20vim%20pelo%20site%20e%20quero%20ajuda%20para%20escolher%20meu%20atendimento." target="_blank" rel="noopener">Chamar no WhatsApp</a>
-          <a class="btn btn-ouro" href="https://www.instagram.com/oraculodanayo/" target="_blank" rel="noopener">@oraculodanayo no Instagram</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="rodape">
-    <div class="container">
-      <span>© <span id="ano">2026</span> Nayara Oliveira · Oráculo da Nayô</span>
-      <a href="https://www.instagram.com/oraculodanayo/" target="_blank" rel="noopener">@oraculodanayo</a>
-    </div>
-  </footer>
-
-  <a class="whats" id="whats" href="https://wa.me/5513997825213?text=Oi%20Nay%C3%B4%2C%20vim%20pelo%20site%20e%20quero%20ajuda%20para%20escolher%20meu%20atendimento." target="_blank" rel="noopener" aria-label="Chamar a Nayô no WhatsApp">
-    <svg viewBox="0 0 24 24" fill="none" stroke="#e2b65a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5c-4.7 0-8.5 3.4-8.5 7.7 0 2.3 1.1 4.3 2.9 5.7l-.7 3.6 3.8-1.9c.8.2 1.6.3 2.5.3 4.7 0 8.5-3.4 8.5-7.7S16.7 3.5 12 3.5Z"/></svg>
-  </a>
-
-  <script src="assets/js/main.js" defer></script>
+</div>
+<script src="assets/js/main.js" defer></script>
 </body>
 </html>

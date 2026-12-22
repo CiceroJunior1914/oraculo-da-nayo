@@ -2,201 +2,139 @@
 (function () {
   'use strict';
   document.documentElement.classList.remove('sem-js');
-  var reduzir = window.matchMedia('(prefers-reduced-motion: reduce)');
-
-  /* ---------- Menu do celular ---------- */
-  var botaoMenu = document.querySelector('.menu-botao');
-  var menu = document.getElementById('menu');
-  function fecharMenu() {
-    menu.classList.remove('aberto');
-    botaoMenu.setAttribute('aria-expanded', 'false');
-    botaoMenu.setAttribute('aria-label', 'Abrir menu');
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+  var suave = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
+  var SEL = { background: '#5B3A73', color: '#f7eedd' };
+  var NAO = { background: 'transparent', color: '#2B1533' };
+  function pintar(botao, ativo) {
+    var c = ativo ? SEL : NAO;
+    botao.style.background = c.background; botao.style.color = c.color;
+    botao.setAttribute('aria-pressed', String(ativo));
   }
-  botaoMenu.addEventListener('click', function () {
-    var aberto = menu.classList.toggle('aberto');
-    botaoMenu.setAttribute('aria-expanded', String(aberto));
-    botaoMenu.setAttribute('aria-label', aberto ? 'Fechar menu' : 'Abrir menu');
+
+  /* Menu */
+  var menuBtn = $('#menu-btn'), menu = $('#menu');
+  function fecharMenu() { menu.hidden = true; menuBtn.setAttribute('aria-expanded', 'false'); menuBtn.setAttribute('aria-label', 'Abrir menu'); }
+  menuBtn.addEventListener('click', function () {
+    var abrir = menu.hidden;
+    menu.hidden = !abrir;
+    menuBtn.setAttribute('aria-expanded', String(abrir));
+    menuBtn.setAttribute('aria-label', abrir ? 'Fechar menu' : 'Abrir menu');
   });
+  document.addEventListener('click', function (e) { if (!menu.hidden && !e.target.closest('header')) fecharMenu(); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') fecharMenu(); });
-  document.addEventListener('click', function (e) {
-    if (!e.target.closest('.topo')) fecharMenu();
-  });
 
-  /* ---------- Abas de atendimento ---------- */
-  var abas = Array.prototype.slice.call(document.querySelectorAll('.opcao'));
-  var paineis = Array.prototype.slice.call(document.querySelectorAll('[data-painel]'));
-  var idPorAba = {};
-  paineis.forEach(function (p) { idPorAba[p.dataset.painel] = p.id; });
-
-  function abrirAba(nome, rolar) {
-    abas.forEach(function (a) {
-      var ativa = a.dataset.aba === nome;
-      a.setAttribute('aria-selected', String(ativa));
-      a.tabIndex = ativa ? 0 : -1;
+  /* Cartas da jornada: abrem o painel de cada atendimento */
+  function abrirPainel(nome, alternar, rolar) {
+    $$('[data-painel]').forEach(function (p) {
+      var este = p.dataset.painel === nome;
+      var abrir = este && (alternar ? p.hidden : true);
+      p.hidden = !abrir;
+      var b = $('[data-tab="' + p.dataset.painel + '"]');
+      if (b) b.setAttribute('aria-expanded', String(abrir));
     });
-    paineis.forEach(function (p) {
-      var ativo = p.dataset.painel === nome;
-      if (ativo && p.hidden) {
-        p.hidden = false;
-        p.classList.remove('entrando'); void p.offsetWidth; p.classList.add('entrando');
-      } else if (!ativo) {
-        p.hidden = true;
-      }
-    });
-    if (rolar) {
-      var alvo = document.getElementById(idPorAba[nome]);
-      if (alvo) alvo.scrollIntoView({ behavior: reduzir.matches ? 'auto' : 'smooth', block: 'start' });
-    }
+    var alvo = document.getElementById('passo-' + nome);
+    if (rolar && alvo && !document.getElementById('painel-' + nome).hidden) alvo.scrollIntoView({ behavior: suave, block: 'start' });
   }
-  abas.forEach(function (a, i) {
-    a.addEventListener('click', function () {
-      abrirAba(a.dataset.aba, window.innerWidth < 760);
-      history.replaceState(null, '', '#' + idPorAba[a.dataset.aba]);
-    });
-    a.addEventListener('keydown', function (e) {
-      var d = e.key === 'ArrowRight' || e.key === 'ArrowDown' ? 1 : e.key === 'ArrowLeft' || e.key === 'ArrowUp' ? -1 : 0;
-      if (!d) return;
-      e.preventDefault();
-      var prox = abas[(i + d + abas.length) % abas.length];
-      prox.focus(); abrirAba(prox.dataset.aba, false);
+  $$('[data-tab]').forEach(function (b) {
+    b.addEventListener('click', function () { abrirPainel(b.dataset.tab, true, true); });
+  });
+  $$('[data-go]').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault(); fecharMenu(); abrirPainel(a.dataset.go, false, true);
+      history.replaceState(null, '', a.getAttribute('href'));
     });
   });
+  $$('#menu a:not([data-go])').forEach(function (a) { a.addEventListener('click', fecharMenu); });
+  var inicio = location.hash.match(/^#passo-(\w+)$/);
+  if (inicio && $('[data-painel="' + inicio[1] + '"]')) abrirPainel(inicio[1], false, true);
 
-  /* Links do menu (e do endereço #raizes, #energia...) abrem a aba certa */
-  function porEndereco(hash, rolar) {
-    var id = (hash || '').replace('#', '');
-    if (id === 'alinhamento' || id === 'magia') { abrirSub(id === 'magia' ? 'mag' : 'ali'); id = 'energia'; }
-    var p = document.getElementById(id);
-    if (p && p.dataset.painel) {
-      abrirAba(p.dataset.painel, false);
-      if (rolar) p.scrollIntoView({ behavior: reduzir.matches ? 'auto' : 'smooth', block: 'start' });
-      return true;
-    }
-    return false;
-  }
-  document.querySelectorAll('.menu a').forEach(function (link) {
-    link.addEventListener('click', function (e) {
-      fecharMenu();
-      if (porEndereco(link.getAttribute('href'), true)) {
-        e.preventDefault();
-        history.replaceState(null, '', link.getAttribute('href'));
-      }
-    });
-  });
-  window.addEventListener('hashchange', function () { porEndereco(location.hash, true); });
-
-  /* ---------- Sub-abas: alinhamento x magia ---------- */
-  var subs = Array.prototype.slice.call(document.querySelectorAll('[data-sub]'));
-  function abrirSub(nome) {
-    subs.forEach(function (b) {
-      var ativa = b.dataset.sub === nome;
-      b.setAttribute('aria-selected', String(ativa));
-      b.tabIndex = ativa ? 0 : -1;
-    });
-    document.querySelectorAll('[data-subpainel]').forEach(function (p) { p.hidden = p.dataset.subpainel !== nome; });
-  }
-  subs.forEach(function (b, i) {
-    b.addEventListener('click', function () { abrirSub(b.dataset.sub); });
-    b.addEventListener('keydown', function (e) {
-      if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
-      var prox = subs[(i + 1) % subs.length]; prox.focus(); abrirSub(prox.dataset.sub);
-    });
-  });
-
-  /* ---------- Moedas ---------- */
+  /* Moedas */
   var PRECOS = {
     brl: { q1: 'R$ 15', q3: 'R$ 40', q5: 'R$ 65', a30: 'R$ 80', v60: 'R$ 140', urg: 'R$ 40', ali: 'R$ 110' },
     eur: { q1: '€ 4,00', q3: '€ 10,00', q5: '€ 15,00', a30: '€ 18,00', v60: '€ 30,00', urg: '€ 9,00', ali: '€ 24,00' },
     gbp: { q1: '£ 3,50', q3: '£ 8,00', q5: '£ 12,00', a30: '£ 15,00', v60: '£ 25,00', urg: '£ 7,50', ali: '£ 20,00' }
   };
-  function trocarMoeda(moeda) {
-    document.querySelectorAll('[data-moeda]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.moeda === moeda)); });
-    document.querySelectorAll('[data-preco]').forEach(function (el) {
-      el.textContent = PRECOS[moeda][el.dataset.preco];
-      el.classList.remove('troca'); void el.offsetWidth; el.classList.add('troca');
+  $$('[data-moeda]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var m = b.dataset.moeda;
+      $$('[data-moeda]').forEach(function (x) { pintar(x, x.dataset.moeda === m); });
+      $$('[data-preco]').forEach(function (el) { el.textContent = PRECOS[m][el.dataset.preco]; });
     });
-    try { localStorage.setItem('nayo-moeda', moeda); } catch (e) { /* sem armazenamento */ }
-  }
-  document.querySelectorAll('[data-moeda]').forEach(function (b) {
-    b.addEventListener('click', function () { trocarMoeda(b.dataset.moeda); });
   });
-  try { var salva = localStorage.getItem('nayo-moeda'); if (salva && PRECOS[salva] && salva !== 'brl') trocarMoeda(salva); } catch (e) { /* ok */ }
 
-  /* ---------- Carta do dia ---------- */
-  var CARTAS = [
-    { id: 'estrela', nome: 'A Estrela', texto: 'Hoje é dia de confiar. A esperança volta quando você se escuta.' },
-    { id: 'lua', nome: 'A Lua', texto: 'Nem tudo está claro agora. Observe os sinais antes de decidir.' },
-    { id: 'forca', nome: 'A Força', texto: 'A sua calma é a sua força hoje. Sem pressa e sem se endurecer.' },
-    { id: 'temperanca', nome: 'A Temperança', texto: 'Equilíbrio: ajuste o ritmo, ouça o corpo e escolha o meio-termo.' },
-    { id: 'sol', nome: 'O Sol', texto: 'Clareza e alegria. Mostre-se do jeito que você é.' },
-    { id: 'sacerdotisa', nome: 'A Sacerdotisa', texto: 'A resposta já está em você. Silencie um pouco para ouvi-la.' }
-  ];
-  var baralho = document.getElementById('baralho');
-  var cartas = Array.prototype.slice.call(baralho.querySelectorAll('.carta'));
-  var leitura = document.getElementById('leitura');
-  var dica = document.getElementById('dica');
-  var rotulos = ['Virar a primeira carta', 'Virar a segunda carta', 'Virar a terceira carta'];
-  var mao = [];
-
-  function distribuir() {
-    mao = CARTAS.slice().sort(function () { return Math.random() - 0.5; }).slice(0, 3);
-    cartas.forEach(function (c, i) {
-      var img = c.querySelector('.frente img');
-      img.src = 'assets/img/cartas/' + mao[i].id + '.webp';
-      img.alt = mao[i].nome;
+  /* Alinhamento energético x Magia */
+  $$('[data-sub]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      $$('[data-sub]').forEach(function (x) { pintar(x, x === b); });
+      $$('[data-subpainel]').forEach(function (p) { p.hidden = p.dataset.subpainel !== b.dataset.sub; });
     });
-  }
-  distribuir();
+  });
 
+  /* Agendamento e pagamento */
+  $$('[data-regras]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var abrir = b.getAttribute('aria-expanded') !== 'true';
+      $$('[data-regras]').forEach(function (x) { x.setAttribute('aria-expanded', String(abrir)); });
+      $$('[data-regras-icone]').forEach(function (x) { x.textContent = abrir ? '−' : '+'; });
+      $$('[data-regras-lista]').forEach(function (x) { x.hidden = !abrir; });
+    });
+  });
+
+  /* Depoimentos */
+  var depoBtn = $('#depo-btn'), depo = $('#depo-lista');
+  depoBtn.addEventListener('click', function () {
+    var abrir = depo.hidden;
+    depo.hidden = !abrir;
+    depoBtn.setAttribute('aria-expanded', String(abrir));
+    depoBtn.textContent = abrir ? 'Fechar depoimentos' : 'Ler os depoimentos (7)';
+  });
+
+  /* Carta do dia */
+  var CARTAS = [
+    { nome: 'A Estrela', texto: 'Hoje é dia de confiar. A esperança volta quando você se escuta.' },
+    { nome: 'A Lua', texto: 'Nem tudo está claro agora. Observe os sinais antes de decidir.' },
+    { nome: 'A Força', texto: 'A sua calma é a sua força hoje. Sem pressa e sem se endurecer.' },
+    { nome: 'A Temperança', texto: 'Equilíbrio: ajuste o ritmo, ouça o corpo e escolha o meio-termo.' },
+    { nome: 'O Sol', texto: 'Clareza e alegria. Mostre-se do jeito que você é.' },
+    { nome: 'A Sacerdotisa', texto: 'A resposta já está em você. Silencie um pouco para ouvi-la.' }
+  ];
+  var ROT = [-9, 0, 9];
+  var cartas = $$('[data-carta]'), leitura = $('#carta-leitura');
+  function mostrar(aberta) {
+    cartas.forEach(function (c, i) {
+      var esta = i === aberta;
+      c.style.transform = 'rotate(' + (esta ? 0 : ROT[i]) + 'deg) translateY(' + (esta ? '-8px' : '0') + ')';
+      c.style.zIndex = esta ? 3 : (i === 1 ? 2 : 1);
+      $('[data-face="aberta"]', c).hidden = !esta;
+      $('[data-face="fechada"]', c).hidden = esta;
+    });
+    leitura.hidden = aberta < 0;
+  }
   cartas.forEach(function (c, i) {
     c.addEventListener('click', function () {
-      if (baralho.classList.contains('virado')) return;
-      c.classList.add('escolhida');
-      baralho.classList.add('virado');
-      c.setAttribute('aria-label', 'Sua carta do dia: ' + mao[i].nome);
-      cartas.forEach(function (o) { if (o !== c) o.tabIndex = -1; });
-      document.getElementById('leitura-nome').textContent = mao[i].nome;
-      document.getElementById('leitura-texto').textContent = mao[i].texto;
-      leitura.hidden = false;
-      dica.hidden = true;
+      var carta = CARTAS[Math.floor(Math.random() * CARTAS.length)];
+      $$('[data-carta-nome]').forEach(function (n) { n.textContent = carta.nome; });
+      $('#carta-nome').textContent = carta.nome;
+      $('#carta-texto').textContent = carta.texto;
+      c.setAttribute('aria-label', 'Sua carta do dia: ' + carta.nome);
+      mostrar(i);
     });
   });
-  document.getElementById('embaralhar').addEventListener('click', function () {
-    leitura.hidden = true;
-    dica.hidden = false;
-    cartas.forEach(function (c, i) { c.classList.remove('escolhida'); c.tabIndex = 0; c.setAttribute('aria-label', rotulos[i]); });
-    baralho.classList.remove('virado');
-    baralho.classList.add('embaralhando');
-    setTimeout(function () { distribuir(); baralho.classList.remove('embaralhando'); }, reduzir.matches ? 0 : 700);
+  $('#embaralhar').addEventListener('click', function () {
+    cartas.forEach(function (c, i) { c.setAttribute('aria-label', 'Virar a carta ' + (i + 1)); });
+    mostrar(-1);
   });
 
-  /* ---------- Revelar ao rolar ---------- */
-  var itens = document.querySelectorAll('.revelar');
-  if ('IntersectionObserver' in window) {
-    var observador = new IntersectionObserver(function (entradas) {
-      entradas.forEach(function (en) {
-        if (en.isIntersecting) { en.target.classList.add('visivel'); observador.unobserve(en.target); }
-      });
-    }, { threshold: 0.12 });
-    itens.forEach(function (el) { observador.observe(el); });
-  } else {
-    itens.forEach(function (el) { el.classList.add('visivel'); });
+  /* Botão do WhatsApp: some no topo e na área de contato */
+  var whats = $('#whats'), topo = $('#topo'), contato = $('#contato');
+  function atualizar() {
+    var noTopo = topo.getBoundingClientRect().bottom > 0;
+    var noContato = contato.getBoundingClientRect().top < window.innerHeight * 0.75;
+    whats.classList.toggle('escondido', noTopo || noContato);
   }
-
-  /* ---------- Botão flutuante do WhatsApp ---------- */
-  var whats = document.getElementById('whats');
-  var contato = document.getElementById('contato');
-  var hero = document.getElementById('inicio');
-  function atualizarWhats() {
-    var depoisDoTopo = hero.getBoundingClientRect().bottom < 0;
-    var noContato = contato.getBoundingClientRect().top < window.innerHeight * 0.7;
-    whats.classList.toggle('escondido', !depoisDoTopo || noContato);
-  }
-  window.addEventListener('scroll', atualizarWhats, { passive: true });
-  window.addEventListener('resize', atualizarWhats);
-  atualizarWhats();
-
-  /* ---------- Ano no rodapé e endereço inicial ---------- */
-  document.getElementById('ano').textContent = new Date().getFullYear();
-  if (location.hash) porEndereco(location.hash, false);
+  window.addEventListener('scroll', atualizar, { passive: true });
+  window.addEventListener('resize', atualizar);
+  atualizar();
 })();
