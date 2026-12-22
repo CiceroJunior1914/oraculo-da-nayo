@@ -32,7 +32,7 @@ Importe o repositório, Configuração de aplicação **Other**, diretório raiz
 
 ## Domínio próprio
 
-Troque `https://oraculo-da-nayo.vercel.app/` pelo novo endereço em `index.html`, `robots.txt` e `sitemap.xml` (localizar e substituir).
+Troque `https://www.oraculodanayo.com.br/` pelo novo endereço em `index.html`, `robots.txt` e `sitemap.xml` (localizar e substituir).
 
 ## Para o Google encontrar o site
 

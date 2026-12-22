@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://oraculo-da-nayo.vercel.app/sitemap.xml
+Sitemap: https://www.oraculodanayo.com.br/sitemap.xml
