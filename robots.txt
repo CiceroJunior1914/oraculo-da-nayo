@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://cicerojunior1914.github.io/oraculo-da-nayo/sitemap.xml
+Sitemap: https://oraculo-da-nayo.vercel.app/sitemap.xml

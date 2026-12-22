@@ -26,13 +26,15 @@ assets/
 - **Cartas do dia:** no bloco `CARTAS` em `assets/js/main.js`. As imagens ficam em `assets/img/cartas/`.
 - **Depoimentos:** imagens em `assets/img/depoimentos/`. Mantenha o texto do depoimento no `alt` de cada imagem.
 
-## Publicar no GitHub Pages
+## Publicar
 
-Settings › Pages › Deploy from a branch › `main` / `(root)`.
+**Vercel:** importe o repositório, Configuração de aplicação **Other**, diretório raiz `./`, sem comando de build. Cada push na branch de produção atualiza o site.
+
+**GitHub Pages:** Settings › Pages › Deploy from a branch › `(root)`. Nesse caso troque o endereço do site pelos do GitHub Pages (veja abaixo).
 
 ## Se mudar para um domínio próprio
 
-Troque `https://cicerojunior1914.github.io/oraculo-da-nayo/` pelo novo endereço em `index.html` (canonical, Open Graph e dados estruturados), `robots.txt` e `sitemap.xml`. No `404.html`, troque `/oraculo-da-nayo/` por `/`.
+Troque `https://oraculo-da-nayo.vercel.app/` pelo novo endereço em `index.html` (canonical, Open Graph e dados estruturados), `robots.txt` e `sitemap.xml`. No `404.html`, troque `/oraculo-da-nayo/` por `/`.
 
 ## Para o Google encontrar o site
 
